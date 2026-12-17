@@ -22,7 +22,7 @@ Cited for what shipped and what a product does.
 | Gemini CLI | [Releases feed](https://github.com/google-gemini/gemini-cli/releases.atom) | agents |
 | Grok, Grok API | [xAI news](https://x.ai/news) (now redirects to spacexsi.com), [Grok API release notes](https://docs.grok.com/developers/release-notes) | tools, models |
 | Meta AI, Muse | [Meta newsroom](https://about.fb.com/news/), [Meta AI blog](https://ai.meta.com/blog/) | tools, agents, models |
-| GitHub Copilot | [GitHub changelog](https://github.blog/changelog/) (Copilot label) | tools, agents |
+| GitHub Copilot | [GitHub changelog](https://blog.github.com/changelog/) (Copilot label) | tools, agents |
 
 ## Tier 2: practitioners (weekly)
 

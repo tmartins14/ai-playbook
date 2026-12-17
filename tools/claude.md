@@ -1,5 +1,5 @@
 # Claude
-Last checked: 2026-12-16 · Level: everyone → builders
+Last checked: 2026-12-17 · Level: everyone → builders
 
 ## In plain English
 Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop and on your phone, give it files, and have it write, summarise, analyse and code. Paid plans add agents that work on tasks for you, such as Cowork and Duet.
@@ -19,6 +19,7 @@ Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop 
 ## Going deeper
 - **Models.** Current models include Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5, plus Fable 5.2 (launched 2026-11-09). See [Models](../models/README.md). ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
 - **For developers.** The Claude API added async tools (2026-12-09), OpenTelemetry export (generally available 2026-12-16) and a Rust SDK in beta. ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
+- **For companies.** On Claude Enterprise, MCP tunnels let Claude reach MCP servers inside a private network (generally available 2026-12-16). ([Claude changelog](https://claude.com/changelog/mcp-tunnels-is-generally-available))
 - **Retirements.** Claude Sonnet 4.5 was retired on 2026-11-30; Opus 4.5 retires on 2027-01-22. ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
 
 ## What the pros say
@@ -30,4 +31,5 @@ Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop 
 - [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview) (advanced)
 
 ## Changelog
+- 2026-12-17: Added Enterprise MCP tunnels.
 - 2026-12-16: Page created.

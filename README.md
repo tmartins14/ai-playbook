@@ -28,7 +28,7 @@ flowchart LR
 | --- | --- | --- |
 | [AI tools](tools/) | The everyday AI apps: what each is good at, who it's for, what it costs | [Claude](tools/claude.md), [ChatGPT](tools/chatgpt.md) |
 | [Agent tools](agents/) | AI that does multi-step work for you: coding agents, desktop agents, personal agents | [Claude Code](agents/claude-code.md) |
-| [AI engineering](engineering/) | How to get good results: prompting, context, evals, RAG, fine-tuning | [Prompting](engineering/prompting.md), [Context](engineering/context.md) |
+| [AI engineering](engineering/) | How to get good results: prompting, context, evals, RAG, fine-tuning | [Prompting](engineering/prompting.md), [Context](engineering/context.md), [Models and effort](engineering/models-and-effort.md) |
 | [Models and use cases](models/) | Which model for which job, from which company, at what price | [The models table](models/README.md) |
 | [From the pros](pros/) | What leading practitioners are saying and building, latest first | [Karpathy](pros/andrej-karpathy.md), [Garry Tan](pros/garry-tan.md), [Matt Pocock](pros/matt-pocock.md), [Lauren Tan](pros/lauren-tan.md) |
 | [Release notes](releases/) | What shipped on each platform, week by week | [December 2026](releases/2026-12.md) |
@@ -40,7 +40,7 @@ flowchart LR
 - **...get better answers from any AI** → [Prompting](engineering/prompting.md)
 - **...have AI do a task for me, not just answer** → [Agent tools](agents/)
 - **...automate coding** → [Claude Code](agents/claude-code.md)
-- **...know which model to use and what it costs** → [Models](models/README.md)
+- **...know which model to use and what it costs** → [Models](models/README.md), then [Models and effort](engineering/models-and-effort.md)
 - **...understand why an AI "forgets" or goes off track in long chats** → [Context](engineering/context.md)
 - **...know what changed this week** → [Release notes](releases/)
 - **...hear what serious builders think** → [From the pros](pros/)

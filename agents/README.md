@@ -1,0 +1,13 @@
+# Agent tools
+
+Agents are AI that does multi-step work for you instead of only answering: it can open files, use apps, browse, write code and check its own results. Most ask for your permission before anything significant.
+
+| Agent | Made by | What it does | Page |
+| --- | --- | --- | --- |
+| Claude Code | Anthropic | Writes, runs and fixes code in your terminal, editor, desktop app or the cloud | [Claude Code](claude-code.md) |
+| Claude Cowork | Anthropic | Multi-step office work in folders and tools you choose; returns decks, docs and spreadsheets. Desktop, web and mobile | Coming. [Product page](https://www.claude.com/cowork) |
+| Claude Duet | Anthropic | Proactive personal agent: morning brief, watches connected apps, runs delegated tasks in its own VM and browser. Out of preview 2026-12-10 | Coming. [Announcement](https://www.claude.com/resources/articles/claude-duet) |
+| Codex | OpenAI | Coding agent in the ChatGPT apps, a CLI and the cloud | Coming. [Changelog](https://learn.chatgpt.com/docs/changelog) |
+| Muse | Meta | Personal AI agent in a chat app, running on its own cloud VM. US from 2026-09-08, EU from 2026-12-07, India from 2026-12-15 | Coming. [Axios](https://axios.com/2026/09/08/meta-debuts-muse-personal-ai-agent), [Meta newsroom](https://about.fb.com/news/) |
+| Gemini agent | Google | Agent in the Gemini app, now one continuous conversation; computer use on Mac | Coming. [Release notes](https://gemini.google/release-notes/) |
+| Grok Bot | xAI / SpaceXSI | xAI's coding agent, used internally at scale | Coming. See [Lauren Tan](../pros/lauren-tan.md) |

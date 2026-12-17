@@ -1,0 +1,16 @@
+# Garry Tan
+Last checked: 2026-12-16
+
+## Who
+President and CEO of Y Combinator, and a hands-on builder who shares his own AI coding setup. ([gstack](https://github.com/garrytan/gstack))
+
+## What he pushes
+- Role-based skills: Claude Code playing CEO, engineer and code reviewer in turn, packaged as gstack under an MIT licence. ([TechCrunch](https://www.techcrunch.com/2026/03/17/why-garry-tans-claude-code-setup-has-gotten-so-much-love-and-hate/))
+- Sharing exact setups so others can copy a working process, not just tips. ([gstack](https://github.com/garrytan/gstack))
+
+## Latest
+- 2026-03-12: Released gstack. It drew praise and pushback; critics said it was "a bunch of prompts" that got attention because of his title. ([TechCrunch](https://www.techcrunch.com/2026/03/17/why-garry-tans-claude-code-setup-has-gotten-so-much-love-and-hate/))
+- Ongoing: gstack keeps shipping releases. ([gstack](https://github.com/garrytan/gstack))
+
+## Changelog
+- 2026-12-16: Page created.

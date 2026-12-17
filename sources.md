@@ -1,0 +1,55 @@
+# Sources
+
+The tier decides what a source can be cited for. See [CLAUDE.md](CLAUDE.md).
+
+Last verified: 2026-12-16. Cartographer re-checks every URL weekly and flags any that fail in its PR.
+
+## Tier 1: first-party (weekly)
+
+Cited for what shipped and what a product does.
+
+| Platform | Source | Feeds region |
+| --- | --- | --- |
+| Claude apps, Cowork, Duet, Claude Code | [Claude changelog](https://claude.com/changelog) | tools, agents |
+| Claude API and models | [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview) | models, engineering |
+| Claude Code | [CHANGELOG.md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [releases feed](https://github.com/anthropics/claude-code/releases.atom) | agents |
+| Anthropic | [News](https://www.anthropic.com/news), [Engineering blog](https://www.anthropic.com/engineering) | engineering, models |
+| Claude docs | [Prompt engineering](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) | engineering |
+| ChatGPT, Codex | [ChatGPT and Codex changelog](https://learn.chatgpt.com/docs/changelog), [Codex releases](https://github.com/openai/codex/releases.atom) | tools, agents |
+| OpenAI | [News](https://openai.com/news/), [API docs: prompting](https://developers.openai.com/api/docs/guides/prompt-engineering) | models, engineering |
+| Gemini app | [Gemini release notes](https://gemini.google/release-notes/) | tools, agents |
+| Gemini API | [Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog) | models |
+| Gemini CLI | [Releases feed](https://github.com/google-gemini/gemini-cli/releases.atom) | agents |
+| Grok, Grok API | [xAI news](https://x.ai/news) (now redirects to spacexsi.com), [Grok API release notes](https://docs.grok.com/developers/release-notes) | tools, models |
+| Meta AI, Muse | [Meta newsroom](https://about.fb.com/news/), [Meta AI blog](https://ai.meta.com/blog/) | tools, agents, models |
+| GitHub Copilot | [GitHub changelog](https://github.blog/changelog/) (Copilot label) | tools, agents |
+
+## Tier 2: practitioners (weekly)
+
+Cited for what the pros say, with the date.
+
+| Who | Where |
+| --- | --- |
+| Andrej Karpathy | [GitHub](https://github.com/karpathy), his blog and YouTube channel |
+| Garry Tan | [gstack](https://github.com/garrytan/gstack), YC and personal YouTube |
+| Matt Pocock | [AI Hero](https://www.aihero.dev/), [skills](https://github.com/mattpocock/skills), YouTube |
+| Lauren Tan | [GitHub (poteto)](https://github.com/poteto), talks |
+| Simon Willison | [Weblog](https://simonwillison.net/) |
+| Hamel Husain | [hamel.dev](https://hamel.dev/) (evals) |
+| Latent Space | [Podcast and newsletter](https://www.latent.space/) |
+
+Read through RSS or Atom where available: GitHub `/releases.atom` and `/commits.atom`, YouTube channel feeds, blog and podcast feeds.
+
+## Tier 3: discovery and benchmarks (monthly)
+
+Never cited for a product claim. Benchmarks may be cited with a date.
+
+- [Hugging Face daily papers](https://huggingface.co/papers)
+- [LMArena](https://lmarena.ai/), [Artificial Analysis](https://artificialanalysis.ai/)
+- [Hacker News](https://news.ycombinator.com/)
+- Reputable tech press (The Verge, TechCrunch, Axios, VentureBeat) to find announcements
+- Tyler's picks from the Notion database "Playbook picks"
+
+## Not read
+
+- X and Instagram directly. X needs a paid API; social content arrives only through Tyler's picks, in his words.

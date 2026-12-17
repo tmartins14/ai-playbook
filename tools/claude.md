@@ -1,0 +1,33 @@
+# Claude
+Last checked: 2026-12-16 · Level: everyone → builders
+
+## In plain English
+Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop and on your phone, give it files, and have it write, summarise, analyse and code. Paid plans add agents that work on tasks for you, such as Cowork and Duet.
+
+## When you'd use it
+- Drafting and editing long documents, emails and reports.
+- Making sense of a PDF, a contract or a spreadsheet.
+- Building slides, documents or small apps without coding.
+
+## What it's good and bad at
+- **The Claude family.** Claude is a set of apps on one account: chat, [Cowork](../agents/README.md) for multi-step office work, [Duet](../agents/README.md) as a proactive personal agent, and [Claude Code](../agents/claude-code.md) for software. ([Cowork](https://www.claude.com/cowork), [Duet](https://www.claude.com/resources/articles/claude-duet))
+- **Office work.** Claude for Microsoft 365 works inside Word and PowerPoint; in December 2026 PowerPoint gained parallel slide building and Word a single list of redlines. ([Claude changelog](https://claude.com/changelog))
+- **Design and slides** are built into Claude itself since 2026-12-14; the separate Claude Design site closed. ([Claude changelog](https://claude.com/changelog))
+- **Plans.** Agent features come with paid plans: Cowork is in Pro, Max, Ultra, Team and Enterprise; Duet in Pro, Max, Ultra and Team. ([Cowork](https://www.claude.com/cowork), [Duet](https://www.claude.com/resources/articles/claude-duet))
+- **Limits.** Agent work counts against your plan's usage limits, and Duet isn't yet available in the EEA, UK or Switzerland (as of 2026-12-10). ([Duet](https://www.claude.com/resources/articles/claude-duet))
+
+## Going deeper
+- **Models.** Current models include Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5, plus Fable 5.2 (launched 2026-11-09). See [Models](../models/README.md). ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
+- **For developers.** The Claude API added async tools (2026-12-09), OpenTelemetry export (generally available 2026-12-16) and a Rust SDK in beta. ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
+- **Retirements.** Claude Sonnet 4.5 was retired on 2026-11-30; Opus 4.5 retires on 2027-01-22. ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
+
+## What the pros say
+- See [From the pros](../pros/) for how Karpathy, Garry Tan, Matt Pocock and Lauren Tan work with Claude and other agents. ([gstack](https://github.com/garrytan/gstack), [skills](https://github.com/mattpocock/skills))
+
+## Further reading
+- [Claude changelog](https://claude.com/changelog), every product update (beginner)
+- [Best practices for prompt engineering](https://claude.com/resources/articles/best-practices-for-prompt-engineering) (beginner)
+- [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview) (advanced)
+
+## Changelog
+- 2026-12-16: Page created.

@@ -1,5 +1,5 @@
 # Claude
-Last checked: 2026-12-17 · Level: everyone → builders
+Last checked: 2026-12-18 · Level: everyone → builders
 
 ## In plain English
 Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop and on your phone, give it files, and have it write, summarise, analyse and code. Paid plans add agents that work on tasks for you, such as Cowork and Duet.
@@ -13,6 +13,7 @@ Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop 
 - **The Claude family.** Claude is a set of apps on one account: chat, [Cowork](../agents/README.md) for multi-step office work, [Duet](../agents/README.md) as a proactive personal agent, and [Claude Code](../agents/claude-code.md) for software. ([Cowork](https://www.claude.com/cowork), [Duet](https://www.claude.com/resources/articles/claude-duet))
 - **Office work.** Claude for Microsoft 365 works inside Word and PowerPoint; in December 2026 PowerPoint gained parallel slide building and Word a single list of redlines. ([Claude changelog](https://claude.com/changelog))
 - **Design and slides** are built into Claude itself since 2026-12-14; the separate Claude Design site closed. ([Claude changelog](https://claude.com/changelog))
+- **Sheets, whiteboards and motion.** Claude Sheets (trackers, budgets, models you edit together) and Claude Whiteboards are generally available, and Claude Motion animates charts and text on Team and Enterprise (all 2026-12-17). ([Claude changelog](https://claude.com/changelog))
 - **Plans.** Agent features come with paid plans: Cowork is in Pro, Max, Ultra, Team and Enterprise; Duet in Pro, Max, Ultra and Team. ([Cowork](https://www.claude.com/cowork), [Duet](https://www.claude.com/resources/articles/claude-duet))
 - **Limits.** Agent work counts against your plan's usage limits, and Duet isn't yet available in the EEA, UK or Switzerland (as of 2026-12-10). ([Duet](https://www.claude.com/resources/articles/claude-duet))
 
@@ -31,5 +32,6 @@ Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop 
 - [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview) (advanced)
 
 ## Changelog
+- 2026-12-18: Added Sheets, Whiteboards and Motion (generally available 2026-12-17).
 - 2026-12-17: Added Enterprise MCP tunnels.
 - 2026-12-16: Page created.

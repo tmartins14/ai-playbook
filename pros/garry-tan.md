@@ -1,5 +1,5 @@
 # Garry Tan
-Last checked: 2026-12-16
+Last checked: 2026-12-18
 
 ## Who
 President and CEO of Y Combinator, and a hands-on builder who shares his own AI coding setup. ([gstack](https://github.com/garrytan/gstack))
@@ -9,8 +9,10 @@ President and CEO of Y Combinator, and a hands-on builder who shares his own AI 
 - Sharing exact setups so others can copy a working process, not just tips. ([gstack](https://github.com/garrytan/gstack))
 
 ## Latest
+- 2026-12-18: gstack 1.113.0.0 adds an optional `/complexity-killer` skill that looks for ways to simplify a codebase and its review process. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-03-12: Released gstack. It drew praise and pushback; critics said it was "a bunch of prompts" that got attention because of his title. ([TechCrunch](https://www.techcrunch.com/2026/03/17/why-garry-tans-claude-code-setup-has-gotten-so-much-love-and-hate/))
 - Ongoing: gstack keeps shipping releases. ([gstack](https://github.com/garrytan/gstack))
 
 ## Changelog
+- 2026-12-18: Added gstack 1.113.0.0.
 - 2026-12-16: Page created.

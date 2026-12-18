@@ -46,7 +46,7 @@ GitHub `.atom` feeds are blocked for this agent. For a GitHub repo's recent acti
 ## Backlog
 
 - [x] engineering/models-and-effort.md
-- [ ] engineering/evals.md
+- [x] engineering/evals.md
 - [ ] engineering/rag.md
 - [ ] engineering/fine-tuning.md
 - [ ] engineering/agent-design.md

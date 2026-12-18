@@ -1,5 +1,5 @@
 # Claude Code
-Last checked: 2026-12-16 · Level: everyone → builders
+Last checked: 2026-12-18 · Level: everyone → builders
 
 ## In plain English
 Claude Code is Anthropic's coding agent. You describe what you want in plain English, and it reads your project, writes code, runs it, and fixes what breaks, asking before anything risky. It started in the terminal and now also runs in VS Code, the Claude desktop app, on the web and on scheduled cloud runs.
@@ -19,6 +19,7 @@ Claude Code is Anthropic's coding agent. You describe what you want in plain Eng
 ## Going deeper
 - **MCP events (beta).** Claude Code can subscribe to events from MCP servers, so a tool can wake it, not only answer it (2.1.349). ([CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Claude changelog](https://claude.com/changelog))
 - **Built-in API docs plugin.** A "Claude Platform" plugin searches the Claude API docs while you build (2.1.349). ([CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
+- **Stacked reviews and finer permissions.** `/code-review --stack` reviews a branch and the branches beneath it in one run, and permission rules can now allow, ask or deny one parameter of an MCP tool, such as which repo it may touch (2.1.352, 2026-12-17). ([CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
 - **Skills and plugins** package reusable instructions; popular public sets include Garry Tan's [gstack](https://github.com/garrytan/gstack) and Matt Pocock's [skills](https://github.com/mattpocock/skills).
 - **Context.** Long sessions compact automatically and sub-agents keep their own context. See [Context](../engineering/context.md). ([Anthropic Engineering](https://anthropic.com/engineering/effective-context-engineering-for-ai-agents))
 
@@ -33,4 +34,5 @@ Claude Code is Anthropic's coding agent. You describe what you want in plain Eng
 - [gstack](https://github.com/garrytan/gstack) and [mattpocock/skills](https://github.com/mattpocock/skills), public skill sets (advanced)
 
 ## Changelog
+- 2026-12-18: Refreshed against sources; added 2.1.352 review and permission changes.
 - 2026-12-16: Page created.

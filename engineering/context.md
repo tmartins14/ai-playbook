@@ -1,5 +1,5 @@
 # Context
-Last checked: 2026-12-16 · Level: everyone → builders
+Last checked: 2026-12-19 · Level: everyone → builders
 
 ## In plain English
 "Context" is everything the AI can see right now: your messages, files you attached, its earlier replies, and any instructions running in the background. It has a limit, and it isn't a perfect memory. The longer a conversation gets, the more likely the AI is to lose track of something from early on. Shorter, focused conversations usually get better answers.
@@ -36,4 +36,5 @@ Products now build these in. Claude Code, for example, compacts long sessions au
 - [Simon Willison's weblog](https://simonwillison.net/), ongoing notes on long-context behaviour (advanced)
 
 ## Changelog
+- 2026-12-19: Refreshed against sources; no changes needed.
 - 2026-12-16: Page created.

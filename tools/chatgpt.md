@@ -1,5 +1,5 @@
 # ChatGPT
-Last checked: 2026-12-18 · Level: everyone → builders
+Last checked: 2026-12-19 · Level: everyone → builders
 
 ## In plain English
 ChatGPT is OpenAI's AI assistant, the best-known of the chat apps. You can type or talk to it, give it files and images, and have it research, write and code. In December 2026 it merged everyday chat and longer "work" tasks into one conversation that decides for itself how hard to think.
@@ -12,6 +12,7 @@ ChatGPT is OpenAI's AI assistant, the best-known of the chat apps. You can type 
 ## What it's good and bad at
 - **One conversation for everything.** Since 2026-12-14, Chat and Work are merged, and ChatGPT switches reasoning levels as needed. ([ChatGPT changelog](https://learn.chatgpt.com/docs/changelog))
 - **Shared allowance with Codex.** On Plus, Pro and Business, ChatGPT and Codex draw from one usage allowance. ([ChatGPT changelog](https://learn.chatgpt.com/docs/changelog))
+- **Voice with live video.** Since 2026-12-18, GPT-Live-1.2 is the voice model; on Plus and above it can see through your phone camera or a shared screen while you talk (iOS and Android). OpenAI notes it can misread small text or miss quick movements. ([OpenAI](https://openai.com/index/introducing-gpt-live-1-2/))
 - **Controls your Mac.** Skydive, in the Mac desktop app, lets ChatGPT operate your computer by voice or text (2026-12-14). ([ChatGPT changelog](https://learn.chatgpt.com/docs/changelog))
 - **Plans.** GPT-6.3 Astra is rolling out on Plus, Pro, Business, Edu and Enterprise; Plus, Pro and Business get three times the usage they had on GPT-6.2 Astra. ([OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/))
 
@@ -28,5 +29,6 @@ ChatGPT is OpenAI's AI assistant, the best-known of the chat apps. You can type 
 - [OpenAI prompt engineering guide](https://developers.openai.com/api/docs/guides/prompt-engineering) (advanced)
 
 ## Changelog
+- 2026-12-19: Added GPT-Live-1.2 voice and live video.
 - 2026-12-18: Refreshed against sources; added usage increase, Codex default model and GPT-5.6 retirement.
 - 2026-12-16: Page created.

@@ -1,5 +1,5 @@
 # Evals
-Last checked: 2026-12-18 · Level: everyone → builders
+Last checked: 2026-12-19 · Level: everyone → builders
 
 ## In plain English
 An eval is a test for AI output. You collect real examples of what you want the AI to handle, decide what a good answer looks like for each, and check the AI's answers against that, ideally automatically. Without evals, every change to a prompt or model is a guess judged by how a few answers "feel". With them, you can tell whether a change made things better or quietly broke something that used to work. Anyone can start one with a spreadsheet of 20 examples and a pass or fail column.
@@ -36,6 +36,7 @@ An eval is a test for AI output. You collect real examples of what you want the 
 - **Test each step where things vary.** Single calls need instruction-following checks; agents need tool choice and argument checks; multi-agent systems add hand-off checks. OpenAI advises adding more agents only when evals justify it. ([OpenAI docs](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
 
 ## What the pros say
+- 2026-12-18: Garry Tan's gstack now tells its agents to treat a failed evaluation as a lead: keep the original failure record, find the root cause, and never weaken the check to get a pass. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-11-28 (updated): Hamel Husain and Shreya Shankar's evals FAQ says that in their projects, 60 to 80% of development time goes to error analysis and evaluation, and that one domain expert should own the judgment of what's good. ([Hamel Husain](https://hamel.dev/blog/posts/evals-faq/))
 - 2026-01-09: Anthropic's engineers say eval scores can't be trusted until someone reads the transcripts behind them. ([Anthropic Engineering](https://anthropic.com/engineering/demystifying-evals-for-ai-agents))
 
@@ -47,4 +48,5 @@ An eval is a test for AI output. You collect real examples of what you want the 
 - [Models and effort](models-and-effort.md), test settings on your own data (beginner)
 
 ## Changelog
+- 2026-12-19: Added Garry Tan's gstack principle on failed evals.
 - 2026-12-18: Page created.

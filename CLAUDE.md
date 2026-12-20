@@ -27,3 +27,6 @@ This repo is a public, living literature review of AI. It has no code except the
 - Text copied from social media. Tyler's picks arrive through the Notion database "Playbook picks" in his own words; publish his take as written with a light copyedit and credit the creator with a link.
 - Opinions in your own voice. The only opinion section is `interesting/`, and it is Tyler's.
 - Affiliate links, sign-ups, or paid tools used to gather sources.
+
+## HQ check-in
+At the start of a session, read hq's org.yaml (gh api repos/tmartins14/hq/contents/org.yaml --jq .content | base64 -d). If the ask belongs in a different repo or line of business, say so and offer a handoff: where to go, why, and a ready prompt. If the work drifts into another line later, flag it once. End by offering "file it": the outcome goes back to hq (decisions to decisions/, pain and ideas to the Notion Inbox). /hq does all of this. If a repo is tagged personal, it is outside HQ: skip this rule.

@@ -1,5 +1,5 @@
 # Models and use cases
-Last checked: 2026-12-20
+Last checked: 2026-12-21
 
 A model is the AI "brain" behind an app. Apps often let you choose one: bigger models are smarter and slower; smaller ones are fast and cheap. Most people can leave the app's default alone.
 
@@ -12,6 +12,9 @@ A model is the AI "brain" behind an app. Apps often let you choose one: bigger m
 | Claude Opus 5.5 | Anthropic | Anthropic's default pick for most work | $4 / $20 | 2026-09-22 | [Claude models](https://platform.claude.com/docs/en/about-claude/models/overview) |
 | Claude Sonnet 5.5 | Anthropic | Everyday balance of quality and speed | $2 / $10 | 2026-09-28 | [Claude models](https://platform.claude.com/docs/en/about-claude/models/overview) |
 | Claude Haiku 5.5 | Anthropic | Fast, cheap, high volume | from $0.10 / $0.50 | 2026-10-07 | [Claude models](https://platform.claude.com/docs/en/about-claude/models/overview) |
+| Gemini 4 Neon | Google | Complex coding, analysis and enterprise work where speed and cost matter | $3 / $15 | 2026-11-18 | [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) |
+| Gemini 4 Hydrogen | Google | Google's fast "daily driver" for agent workflows and everyday tasks | $1.50 / $7.50 | 2026-11-12 | [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/) |
+| Gemini Helium | Google | High-volume work, sub-agents, everyday tasks at low latency | $1.50 / $7.50 | 2026-12-18 | [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) |
 | Gemini 4 Argon | Google | Complex coding, agents, math and science | see source | 2026-10-13 | [Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog) |
 | Gemini 3.8 Flash | Google | Fast software and agent workflows | see source | 2026-09-02 | [Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog) |
 | Grok 4.6 | xAI | Long-running agent tasks, research, apps | $2 / $6 | 2026-08-12 | [xAI](https://spacexsi.com/news/grok-4-6) |
@@ -23,12 +26,13 @@ A model is the AI "brain" behind an app. Apps often let you choose one: bigger m
 
 - **Everyday chat, writing, summaries:** the app's default. Switching rarely beats a better prompt. ([Prompting](../engineering/prompting.md))
 - **Hard problems, long agent tasks:** the top tier (Fable or Opus, Astra, Argon), with thinking or reasoning turned on. ([Claude release notes](https://platform.claude.com/docs/en/release-notes/overview), [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/))
-- **High volume or speed:** the small tier (Haiku, Flash). ([Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog))
+- **High volume or speed:** the small tier (Haiku, Flash, Gemini Helium). ([Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog), [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/))
 
 ## Compare them yourself
 - [LMArena](https://lmarena.ai/): people vote blind between two answers.
 - [Artificial Analysis](https://artificialanalysis.ai/): quality, speed and price side by side.
 
 ## Changelog
+- 2026-12-21: Added Gemini Helium, Gemini 4 Hydrogen and Gemini 4 Neon from Google's announcements (prices as of 2026-12-21). Gemini 4 Carbon still to add: no date or price found yet.
 - 2026-12-20: Refreshed against the Claude models page: filled Opus, Sonnet and Haiku 5.5 prices (as of 2026-12-20), updated Claude "best for" lines; confirmed Gemini 4 Argon and 3.8 Flash are still current on the Gemini models page.
 - 2026-12-16: Page created.

@@ -10,4 +10,4 @@ How to get good, reliable results from AI models, from your first prompt to prod
 | [Evals](evals.md) | Testing whether AI output is actually good | Live |
 | [RAG](rag.md) | Giving a model your own documents to answer from | Live |
 | [Fine-tuning](fine-tuning.md) | Training a model further on your own examples, and when not to | Live |
-| Agent design | Tools, loops and guardrails for AI that acts | Coming. See [context engineering](context.md#going-deeper) |
+| [Agent design](agent-design.md) | Tools, loops and guardrails for AI that acts | Live |

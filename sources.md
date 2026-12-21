@@ -18,7 +18,8 @@ Cited for what shipped and what a product does.
 | ChatGPT, Codex | [ChatGPT and Codex changelog](https://learn.chatgpt.com/docs/changelog), [Codex releases](https://github.com/openai/codex/releases.atom) | tools, agents |
 | OpenAI | [News](https://openai.com/news/), [API docs: prompting](https://developers.openai.com/api/docs/guides/prompt-engineering) | models, engineering |
 | Gemini app | [Gemini release notes](https://gemini.google/release-notes/) | tools, agents |
-| Gemini API | [Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog) | models |
+| Gemini API | [Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog) (agent fetches served a copy from 2026-11; check the blog feed below too) | models |
+| Google models | [Google blog: Gemini models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/), [RSS](https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/) | models, tools |
 | Gemini CLI | [Releases feed](https://github.com/google-gemini/gemini-cli/releases.atom) | agents |
 | Grok, Grok API | [xAI news](https://x.ai/news) (now redirects to spacexsi.com), [Grok API release notes](https://docs.grok.com/developers/release-notes) | tools, models |
 | Meta AI, Muse | [Meta newsroom](https://about.fb.com/news/), [Meta AI blog](https://ai.meta.com/blog/) | tools, agents, models |

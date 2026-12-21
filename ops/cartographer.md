@@ -49,7 +49,7 @@ GitHub `.atom` feeds are blocked for this agent. For a GitHub repo's recent acti
 - [x] engineering/evals.md
 - [x] engineering/rag.md
 - [x] engineering/fine-tuning.md
-- [ ] engineering/agent-design.md
+- [x] engineering/agent-design.md
 - [ ] tools/gemini.md
 - [ ] tools/grok.md
 - [ ] tools/meta-ai.md

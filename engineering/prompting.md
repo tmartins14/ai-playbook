@@ -1,5 +1,5 @@
 # Prompting
-Last checked: 2026-12-19 · Level: everyone → builders
+Last checked: 2026-12-21 · Level: everyone → builders
 
 ## In plain English
 A prompt is what you type to an AI. The AI can't read your mind, so it fills any gaps with a safe, generic guess. Good prompting means removing the guesswork: say what you want, who it's for, why, and what "good" looks like. Most bad answers come from short, vague requests, not from a bad AI.
@@ -35,5 +35,6 @@ A prompt is what you type to an AI. The AI can't read your mind, so it fills any
 - [Effective context engineering for AI agents](https://anthropic.com/engineering/effective-context-engineering-for-ai-agents), Anthropic (advanced)
 
 ## Changelog
+- 2026-12-21: Refreshed against sources; no changes needed.
 - 2026-12-19: Refreshed against sources; no changes needed.
 - 2026-12-16: Page created.

@@ -1,5 +1,5 @@
 # Garry Tan
-Last checked: 2026-12-19
+Last checked: 2026-12-21
 
 ## Who
 President and CEO of Y Combinator, and a hands-on builder who shares his own AI coding setup. ([gstack](https://github.com/garrytan/gstack))
@@ -15,6 +15,7 @@ President and CEO of Y Combinator, and a hands-on builder who shares his own AI 
 - Ongoing: gstack keeps shipping releases. ([gstack](https://github.com/garrytan/gstack))
 
 ## Changelog
+- 2026-12-21: Checked; no notable new items.
 - 2026-12-19: Added gstack 1.113.1.0.
 - 2026-12-18: Added gstack 1.113.0.0.
 - 2026-12-16: Page created.

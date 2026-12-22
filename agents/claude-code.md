@@ -17,6 +17,7 @@ Claude Code is Anthropic's coding agent. You describe what you want in plain Eng
 - **Ships very often**, sometimes several versions a week, so behaviour changes. Check the changelog when something feels different. ([CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
 
 ## Going deeper
+- **Default models.** Since 2.1.354 (2026-12-21), Opus 5.6 and Sonnet 5.6 are the default Opus and Sonnet on most plans, starting at medium effort. Effort levels saved for the 5.5 models don't carry over; set yours again with `/effort`. On Enterprise an admin has to turn them on. ([CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
 - **MCP events (beta).** Claude Code can subscribe to events from MCP servers, so a tool can wake it, not only answer it (2.1.349). ([CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [Claude changelog](https://claude.com/changelog))
 - **Built-in API docs plugin.** A "Claude Platform" plugin searches the Claude API docs while you build (2.1.349). ([CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
 - **Stacked reviews and finer permissions.** `/code-review --stack` reviews a branch and the branches beneath it in one run, and permission rules can now allow, ask or deny one parameter of an MCP tool, such as which repo it may touch (2.1.352, 2026-12-17). ([CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
@@ -35,6 +36,7 @@ Claude Code is Anthropic's coding agent. You describe what you want in plain Eng
 - [gstack](https://github.com/garrytan/gstack) and [mattpocock/skills](https://github.com/mattpocock/skills), public skill sets (advanced)
 
 ## Changelog
+- 2026-12-21: Added the 5.6 default models (2.1.354).
 - 2026-12-21: Replaced a news-site citation for Karpathy (Tier 3, timing out in the link check) with Simon Willison's quote of his post.
 - 2026-12-19: Added MCP server skills (2.1.353) and the 2027-02-16 auto mode change.
 - 2026-12-18: Refreshed against sources; added 2.1.352 review and permission changes.

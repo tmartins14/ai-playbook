@@ -1,5 +1,5 @@
 # Context
-Last checked: 2026-12-19 · Level: everyone → builders
+Last checked: 2026-12-21 · Level: everyone → builders
 
 ## In plain English
 "Context" is everything the AI can see right now: your messages, files you attached, its earlier replies, and any instructions running in the background. It has a limit, and it isn't a perfect memory. The longer a conversation gets, the more likely the AI is to lose track of something from early on. Shorter, focused conversations usually get better answers.
@@ -11,7 +11,7 @@ Last checked: 2026-12-19 · Level: everyone → builders
 
 ## Doing it well
 1. **Treat context as a budget.** Models recall less reliably as context grows, which Anthropic calls "context rot". Include what's high-signal, leave out the rest. ([Anthropic Engineering](https://anthropic.com/engineering/effective-context-engineering-for-ai-agents))
-2. **Start fresh for a new task.** Carry over a short summary, not the whole history. ([Anthropic Engineering](https://anthropic.com/engineering/effective-context-engineering-for-ai-agents))
+2. **Carry a summary, not the whole history.** Near the limit, Anthropic's agents summarise the conversation and continue in a fresh context with that summary. In a chat app you can do the same by hand: start a new chat with the key decisions and open questions. ([Anthropic Engineering](https://anthropic.com/engineering/effective-context-engineering-for-ai-agents))
 3. **Keep standing instructions minimal.** Start small, test, and add detail only where it fails. ([Anthropic Engineering](https://anthropic.com/engineering/effective-context-engineering-for-ai-agents))
 4. **Give a few varied examples, not every edge case.** ([Anthropic Engineering](https://anthropic.com/engineering/effective-context-engineering-for-ai-agents))
 
@@ -27,8 +27,9 @@ For builders of agents and AI features, from Anthropic's [context engineering gu
 Products now build these in. Claude Code, for example, compacts long sessions automatically and runs sub-agents with their own context. ([Claude Code CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
 
 ## What the pros say
-- 2026-09-17: Matt Pocock compares coding agents to the amnesiac lead in *Memento*: every session starts fresh, so the codebase and its docs must carry the context. ([Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock))
 - 2026-11-14: Lauren Tan notes agents copy whatever patterns already exist in a codebase, so cleaning up old patterns is part of managing what they see. ([TeamDay](https://www.teamday.ai/ai/lauren-tan-spacexsi-grok-bot-11000-agent-prs-lint-rules))
+- 2026-11-12: Matt Pocock suggests a "home repo" when work spans several repos: one place for shared skills, docs and pointers, so an agent started there can find the rest. ([AI Hero](https://www.aihero.dev/the-home-repo-pattern))
+- 2026-09-17: Matt Pocock compares coding agents to the amnesiac lead in *Memento*: every session starts fresh, so the codebase and its docs must carry the context. ([Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock))
 
 ## Further reading
 - [Effective context engineering for AI agents](https://anthropic.com/engineering/effective-context-engineering-for-ai-agents), Anthropic (advanced)
@@ -36,5 +37,6 @@ Products now build these in. Claude Code, for example, compacts long sessions au
 - [Simon Willison's weblog](https://simonwillison.net/), ongoing notes on long-context behaviour (advanced)
 
 ## Changelog
+- 2026-12-21: Refreshed against sources; reworded the summary step to match what Anthropic's guide says; added Matt Pocock's home repo pattern.
 - 2026-12-19: Refreshed against sources; no changes needed.
 - 2026-12-16: Page created.

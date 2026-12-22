@@ -14,11 +14,13 @@ Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop 
 - **Office work.** Claude for Microsoft 365 works inside Word and PowerPoint; in December 2026 PowerPoint gained parallel slide building and Word a single list of redlines. ([Claude changelog](https://claude.com/changelog))
 - **Design and slides** are built into Claude itself since 2026-12-14; the separate Claude Design site closed. ([Claude changelog](https://claude.com/changelog))
 - **Sheets, whiteboards and motion.** Claude Sheets (trackers, budgets, models you edit together) and Claude Whiteboards are generally available, and Claude Motion animates charts and text on Team and Enterprise (all 2026-12-17). ([Claude changelog](https://claude.com/changelog))
+- **3D models.** Claude 3D Builds (beta on Pro, Max and Ultra since 2026-12-21) turns a description, photo or sketch into a 3D model you can export for 3D printing. Its stress test is only an early estimate, so test anything safety-related in real life. ([Claude changelog](https://claude.com/changelog/design-3d-parts-in-claude))
 - **Plans.** Agent features come with paid plans: Cowork is in Pro, Max, Ultra, Team and Enterprise; Duet in Pro, Max, Ultra and Team. ([Cowork](https://www.claude.com/cowork), [Duet](https://www.claude.com/resources/articles/claude-duet))
 - **Limits.** Agent work counts against your plan's usage limits, and Duet isn't yet available in the EEA, UK or Switzerland (as of 2026-12-10). ([Duet](https://www.claude.com/resources/articles/claude-duet))
 
 ## Going deeper
-- **Models.** Current models include Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5, plus Fable 5.2 (launched 2026-11-09). See [Models](../models/README.md). ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
+- **Models.** Current models are Claude Opus 5.6 and Sonnet 5.6 (both launched 2026-12-21), Haiku 5.5, and Fable 5.2 (launched 2026-11-09). Paid plans get both 5.6 models; the Free plan uses Sonnet 5.6. See [Models](../models/README.md). ([Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
+- **Moving an app to the 5.6 models.** Structured outputs no longer guarantee a schema match, thinking can't be turned off, and Opus 5.6 requires data retention by default. ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
 - **For developers.** The Claude API added async tools (2026-12-09), OpenTelemetry export (generally available 2026-12-16) and a Rust SDK in beta. ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
 - **Files and connectors.** Claude can send your files to supported connected apps and save files from them (generally available 2026-12-18). ([Claude changelog](https://claude.com/changelog))
 - **Browser tasks.** Claude's cloud browser can save a login for later visits, and takes PINs and API keys in a secure form rather than the chat (2026-12-18). ([Claude changelog](https://claude.com/changelog))
@@ -34,6 +36,7 @@ Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop 
 - [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview) (advanced)
 
 ## Changelog
+- 2026-12-21: Added Opus 5.6, Sonnet 5.6 and 3D Builds.
 - 2026-12-21: Refreshed against sources (models, API dates and retirements confirmed); added file transfer with connectors.
 - 2026-12-19: Added saved logins and secure entry for browser tasks.
 - 2026-12-18: Added Sheets, Whiteboards and Motion (generally available 2026-12-17).

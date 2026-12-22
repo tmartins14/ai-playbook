@@ -23,7 +23,7 @@ Cited for what shipped and what a product does.
 | Gemini CLI | [Releases feed](https://github.com/google-gemini/gemini-cli/releases.atom) | agents |
 | Grok, Grok API | [xAI news](https://x.ai/news) (now redirects to spacexsi.com), [Grok API release notes](https://docs.grok.com/developers/release-notes) | tools, models |
 | Meta AI, Muse | [Meta newsroom](https://about.fb.com/news/), [Meta AI blog](https://ai.meta.com/blog/) | tools, agents, models |
-| GitHub Copilot | [GitHub changelog](https://blog.github.com/changelog/) (Copilot label) | tools, agents |
+| GitHub Copilot | [GitHub changelog, Copilot label](https://blog.github.com/changelog/label/copilot/) (the unfiltered page can be served days old) | tools, agents |
 
 ## Tier 2: practitioners (weekly)
 
@@ -33,7 +33,7 @@ Cited for what the pros say, with the date.
 | --- | --- |
 | Andrej Karpathy | [GitHub](https://github.com/karpathy), his blog and YouTube channel |
 | Garry Tan | [gstack](https://github.com/garrytan/gstack), YC and personal YouTube |
-| Matt Pocock | [AI Hero](https://www.aihero.dev/), [skills](https://github.com/mattpocock/skills), YouTube |
+| Matt Pocock | [AI Hero posts](https://www.aihero.dev/posts) (dated; the home page is not), [skills](https://github.com/mattpocock/skills), YouTube |
 | Lauren Tan | [GitHub (poteto)](https://github.com/poteto), talks |
 | Simon Willison | [Weblog](https://simonwillison.net/) |
 | Hamel Husain | [hamel.dev](https://hamel.dev/) (evals) |

@@ -6,7 +6,7 @@ The everyday AI apps you chat with. Most now also do tasks for you; those agent 
 | --- | --- | --- | --- |
 | Claude | Anthropic | Writing, analysis, documents, coding | [Claude](claude.md) |
 | ChatGPT | OpenAI | General questions, voice, images, coding | [ChatGPT](chatgpt.md) |
-| Gemini | Google | People who live in Google apps and Android | Coming. [Release notes](https://gemini.google/release-notes/) |
+| Gemini | Google | People who live in Google apps and Android | [Gemini](gemini.md) |
 | Grok | xAI | Real-time X content | Coming. [News](https://x.ai/news) |
 | Meta AI | Meta | WhatsApp, Instagram, Messenger and Meta glasses users | Coming. [Newsroom](https://about.fb.com/news/) |
 | GitHub Copilot | Microsoft / GitHub | Developers inside their code editor | Coming. [Changelog](https://github.blog/changelog/) |

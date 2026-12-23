@@ -1,5 +1,5 @@
 # RAG
-Last checked: 2026-12-19 · Level: everyone → builders
+Last checked: 2026-12-22 · Level: everyone → builders
 
 ## In plain English
 RAG stands for "retrieval-augmented generation". Before the AI answers, a search step finds the few passages from your own documents that look relevant and pastes them in with your question, so the answer comes from your material and not only from what the model learned in training. It's how "chat with your files" and company help bots work. The answer can only be as good as what the search finds: if the right passage isn't retrieved, the AI will guess or say it doesn't know. For small collections, you often don't need RAG at all, because the whole thing fits in the AI's context.
@@ -44,4 +44,5 @@ RAG stands for "retrieval-augmented generation". Before the AI answers, a search
 - [Context](context.md), why stuffing everything in has limits too (beginner)
 
 ## Changelog
+- 2026-12-22: Re-checked against sources; no facts changed. The Gemini File Search page could only be read as a copy from early November.
 - 2026-12-19: Page created.

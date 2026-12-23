@@ -1,5 +1,5 @@
 # Evals
-Last checked: 2026-12-19 · Level: everyone → builders
+Last checked: 2026-12-22 · Level: everyone → builders
 
 ## In plain English
 An eval is a test for AI output. You collect real examples of what you want the AI to handle, decide what a good answer looks like for each, and check the AI's answers against that, ideally automatically. Without evals, every change to a prompt or model is a guess judged by how a few answers "feel". With them, you can tell whether a change made things better or quietly broke something that used to work. Anyone can start one with a spreadsheet of 20 examples and a pass or fail column.
@@ -26,7 +26,9 @@ An eval is a test for AI output. You collect real examples of what you want the 
 **Making a model judge trustworthy:**
 - Anthropic's docs suggest grading with a different model from the one that produced the answer, and constraining the grader's output (for example, "yes" or "no" only) so it's easy to parse. ([Claude docs](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests))
 - Husain and Shankar suggest one judge per failure type, validated on 100 to 200 labelled examples per failure, tracking how often it catches real failures and how often it correctly passes good answers. ([Hamel Husain](https://hamel.dev/blog/posts/evals-faq/))
-- Generic text-similarity metrics such as ROUGE and BERTScore rarely tell you whether an LLM app is working. ([Hamel Husain](https://hamel.dev/blog/posts/evals-faq/), [OpenAI docs](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
+- Generic text-similarity metrics such as ROUGE and BERTScore rarely tell you whether an LLM app is working, though they can help when testing search. ([Hamel Husain](https://hamel.dev/blog/posts/evals-faq/))
+
+**OpenAI's own eval tool is gone.** The Evals API and dashboard shut down on 2026-11-30; OpenAI lists Promptfoo as a replacement. ([OpenAI deprecations](https://developers.openai.com/api/docs/deprecations))
 
 **Evals for agents:**
 - **Vocabulary.** A task is one test; each attempt is a trial; the transcript is the full record; the outcome is the final state, such as whether a booking now exists. ([Anthropic Engineering](https://anthropic.com/engineering/demystifying-evals-for-ai-agents))
@@ -36,6 +38,7 @@ An eval is a test for AI output. You collect real examples of what you want the 
 - **Test each step where things vary.** Single calls need instruction-following checks; agents need tool choice and argument checks; multi-agent systems add hand-off checks. OpenAI advises adding more agents only when evals justify it. ([OpenAI docs](https://developers.openai.com/api/docs/guides/evaluation-best-practices))
 
 ## What the pros say
+- 2026-12-17: Hamel Husain and Antaripa Saha warn against choosing a model on a public benchmark score, because tasks and answer keys are often faulty. Use benchmarks to make a shortlist, read some of the transcripts, then test on your own work. ([Hamel Husain](https://hamel.dev/blog/posts/benchmarks/index.html))
 - 2026-12-18: Garry Tan's gstack now tells its agents to treat a failed evaluation as a lead: keep the original failure record, find the root cause, and never weaken the check to get a pass. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-11-28 (updated): Hamel Husain and Shreya Shankar's evals FAQ says that in their projects, 60 to 80% of development time goes to error analysis and evaluation, and that one domain expert should own the judgment of what's good. ([Hamel Husain](https://hamel.dev/blog/posts/evals-faq/))
 - 2026-01-09: Anthropic's engineers say eval scores can't be trusted until someone reads the transcripts behind them. ([Anthropic Engineering](https://anthropic.com/engineering/demystifying-evals-for-ai-agents))
@@ -48,5 +51,6 @@ An eval is a test for AI output. You collect real examples of what you want the 
 - [Models and effort](models-and-effort.md), test settings on your own data (beginner)
 
 ## Changelog
+- 2026-12-22: Re-checked against sources. Added the benchmarks post and OpenAI's Evals shutdown; dropped an OpenAI citation that didn't support the text-similarity point.
 - 2026-12-19: Added Garry Tan's gstack principle on failed evals.
 - 2026-12-18: Page created.

@@ -21,7 +21,8 @@ Cited for what shipped and what a product does.
 | Gemini API | [Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog) (agent fetches served a copy from 2026-11; check the blog feed below too) | models |
 | Google models | [Google blog: Gemini models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/), [RSS](https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/) | models, tools |
 | Gemini CLI | [Releases feed](https://github.com/google-gemini/gemini-cli/releases.atom) | agents |
-| Grok, Grok API | [xAI news](https://x.ai/news) (now redirects to spacexsi.com), [Grok API release notes](https://docs.grok.com/developers/release-notes) | tools, models |
+| Grok, Grok Build, Grok Bot | [Grok news](https://grok.com/news) (the active product feed), [Grok app changelog](https://grok.com/release-notes) | tools, agents |
+| xAI models, Grok API | [xAI news](https://spacexsi.com/news) (moved from x.ai/news; no posts since 2026-10), [Grok API release notes](https://docs.grok.com/developers/release-notes) | tools, models |
 | Meta AI, Muse | [Meta newsroom](https://about.fb.com/news/), [Meta AI blog](https://ai.meta.com/blog/) | tools, agents, models |
 | GitHub Copilot | [GitHub changelog, Copilot label](https://blog.github.com/changelog/label/copilot/) (the unfiltered page can be served days old) | tools, agents |
 

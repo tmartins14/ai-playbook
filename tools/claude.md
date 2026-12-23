@@ -1,5 +1,5 @@
 # Claude
-Last checked: 2026-12-21 · Level: everyone → builders
+Last checked: 2026-12-22 · Level: everyone → builders
 
 ## In plain English
 Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop and on your phone, give it files, and have it write, summarise, analyse and code. Paid plans add agents that work on tasks for you, such as Cowork and Duet.
@@ -23,11 +23,13 @@ Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop 
 - **Moving an app to the 5.6 models.** Structured outputs no longer guarantee a schema match, thinking can't be turned off, and Opus 5.6 requires data retention by default. ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
 - **For developers.** The Claude API added async tools (2026-12-09), OpenTelemetry export (generally available 2026-12-16) and a Rust SDK in beta. ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
 - **Files and connectors.** Claude can send your files to supported connected apps and save files from them (generally available 2026-12-18). ([Claude changelog](https://claude.com/changelog))
+- **Projects that talk to each other.** One Claude project can message another, for example to ask a question and get the answer back (beta on Pro, Max and Ultra since 2026-12-22). You approve it the first time and can turn it off per project. ([Claude changelog](https://claude.com/changelog/projects-can-message-each-other))
 - **Browser tasks.** Claude's cloud browser can save a login for later visits, and takes PINs and API keys in a secure form rather than the chat (2026-12-18). ([Claude changelog](https://claude.com/changelog))
 - **For companies.** On Claude Enterprise, MCP tunnels let Claude reach MCP servers inside a private network (generally available 2026-12-16). ([Claude changelog](https://claude.com/changelog/mcp-tunnels-is-generally-available))
 - **Retirements.** Claude Sonnet 4.5 was retired on 2026-11-30; Opus 4.5 retires on 2027-01-22. ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview))
 
 ## What the pros say
+- 2026-12-21: Simon Willison thinks Sonnet 5.6 is now the strongest model people can use for free, though he had not used it much yet. He is critical of Anthropic's new limits on using Claude for AI research. ([Simon Willison](https://simonwillison.net/2026/Dec/21/claude-5-6/))
 - See [From the pros](../pros/) for how Karpathy, Garry Tan, Matt Pocock and Lauren Tan work with Claude and other agents. ([gstack](https://github.com/garrytan/gstack), [skills](https://github.com/mattpocock/skills))
 
 ## Further reading
@@ -36,6 +38,7 @@ Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop 
 - [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview) (advanced)
 
 ## Changelog
+- 2026-12-22: Added project messaging and Simon Willison's first take on the 5.6 models.
 - 2026-12-21: Added Opus 5.6, Sonnet 5.6 and 3D Builds.
 - 2026-12-21: Refreshed against sources (models, API dates and retirements confirmed); added file transfer with connectors.
 - 2026-12-19: Added saved logins and secure entry for browser tasks.

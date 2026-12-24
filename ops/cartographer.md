@@ -52,7 +52,7 @@ GitHub `.atom` feeds are blocked for this agent. For a GitHub repo's recent acti
 - [x] engineering/agent-design.md
 - [x] tools/gemini.md
 - [x] tools/grok.md
-- [ ] tools/meta-ai.md
+- [x] tools/meta-ai.md
 - [ ] tools/copilot.md
 - [ ] agents/claude-cowork.md
 - [ ] agents/claude-duet.md

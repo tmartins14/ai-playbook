@@ -1,5 +1,5 @@
 # Claude Code
-Last checked: 2026-12-21 · Level: everyone → builders
+Last checked: 2026-12-23 · Level: everyone → builders
 
 ## In plain English
 Claude Code is Anthropic's coding agent. You describe what you want in plain English, and it reads your project, writes code, runs it, and fixes what breaks, asking before anything risky. It started in the terminal and now also runs in VS Code, the Claude desktop app, on the web and on scheduled cloud runs.
@@ -22,10 +22,12 @@ Claude Code is Anthropic's coding agent. You describe what you want in plain Eng
 - **Built-in API docs plugin.** A "Claude Platform" plugin searches the Claude API docs while you build (2.1.349). ([CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
 - **Stacked reviews and finer permissions.** `/code-review --stack` reviews a branch and the branches beneath it in one run, and permission rules can now allow, ask or deny one parameter of an MCP tool, such as which repo it may touch (2.1.352, 2026-12-17). ([CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
 - **Auto mode change.** Anthropic says auto mode changes on 2027-02-16; update Claude Code and check any gateway you use before then to keep it working. ([Claude changelog](https://claude.com/changelog))
+- **Advisor going away.** The experimental advisor, a second model that checks the first, turns off by default on 2027-01-05 for people using Anthropic's own API and apps. Ask for a subagent with a stronger model instead. ([Claude changelog](https://claude.com/changelog/claude-code-advisor-turns-off-by-default))
 - **Skills and plugins** package reusable instructions, and MCP servers can ship skills too (generally available in 2.1.353, 2026-12-18); popular public sets include Garry Tan's [gstack](https://github.com/garrytan/gstack) and Matt Pocock's [skills](https://github.com/mattpocock/skills).
 - **Context.** Long sessions compact automatically and sub-agents keep their own context. See [Context](../engineering/context.md). ([Anthropic Engineering](https://anthropic.com/engineering/effective-context-engineering-for-ai-agents))
 
 ## What the pros say
+- 2026-12-21: Boris Cherny, who leads Claude Code at Anthropic and so is describing an in-house product, says Claude now writes nearly all the code merged there, and that the hard part has moved to deciding what to build. The suggested habit: treat each agent failure as a test case and automate the fix. ([Boris Cherny](https://borischerny.com/ai/2026/12/21/software-singularity.html), via [Simon Willison](https://simonwillison.net/2026/Dec/23/boris-cherny/))
 - 2026-09-17: Matt Pocock: agents handle tactical coding so engineers can focus on design; build with "tracer bullets" end to end rather than layer by layer. ([Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock))
 - 2026-03-12: Garry Tan open-sourced gstack, his Claude Code setup of role-based skills (CEO, engineer, reviewer). Critics called it "a bunch of prompts". ([TechCrunch](https://www.techcrunch.com/2026/03/17/why-garry-tans-claude-code-setup-has-gotten-so-much-love-and-hate/))
 - 2026-02-26: Karpathy said coding agents "basically didn't work before December and basically work since." ([Simon Willison, 2026-02-26](https://simonwillison.net/2026/Feb/26/andrej-karpathy/))
@@ -36,6 +38,7 @@ Claude Code is Anthropic's coding agent. You describe what you want in plain Eng
 - [gstack](https://github.com/garrytan/gstack) and [mattpocock/skills](https://github.com/mattpocock/skills), public skill sets (advanced)
 
 ## Changelog
+- 2026-12-23: Added the advisor switch-off and Boris Cherny's essay.
 - 2026-12-21: Added the 5.6 default models (2.1.354).
 - 2026-12-21: Replaced a news-site citation for Karpathy (Tier 3, timing out in the link check) with Simon Willison's quote of his post.
 - 2026-12-19: Added MCP server skills (2.1.353) and the 2027-02-16 auto mode change.

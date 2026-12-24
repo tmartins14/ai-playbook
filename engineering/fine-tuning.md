@@ -1,5 +1,5 @@
 # Fine-tuning
-Last checked: 2026-12-20 · Level: everyone → builders
+Last checked: 2026-12-23 · Level: everyone → builders
 
 ## In plain English
 Fine-tuning means training an existing AI model a bit more on your own examples, so it picks up a style, format or narrow skill without being told every time. It's like giving a new hire a stack of finished work to copy rather than a long instruction sheet. It's good at teaching how to answer (tone, structure, house rules) and poor at teaching new facts, which is what [RAG](rag.md) is for. Most people never need it: better prompts and a few examples in the prompt solve most problems. It has also become harder to get, as of December 2026: OpenAI shut down its self-serve fine-tuning on 2026-12-15, and the Gemini API has no model you can tune.
@@ -14,7 +14,7 @@ Fine-tuning means training an existing AI model a bit more on your own examples,
 2. **Push prompting as far as it goes.** Write a prompt, measure it, then add a few input-and-ideal-answer examples to the prompt and measure again on examples it hasn't seen. OpenAI now points developers to this instead of tuning. ([OpenAI docs: Model optimization](https://developers.openai.com/api/docs/guides/model-optimization))
 3. **Use RAG for facts, tuning for behavior.** Meta's guidance is that tuning suits tone, style, format and narrow skills, and is usually not the way to add new knowledge; changing or cited knowledge belongs in retrieval. The two can be combined. ([Meta AI blog, 2024-08-07](https://ai.meta.com/blog/when-to-fine-tune-llms-vs-other-techniques/))
 4. **Collect a few hundred good examples.** Google's tuning docs suggest "100 examples or more" and say quality matters more than quantity; Meta reports gains from a few hundred on tasks where the base model starts weak. ([Google Cloud: Tuning](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning), [Meta AI blog](https://ai.meta.com/blog/when-to-fine-tune-llms-vs-other-techniques/))
-5. **Check where you can actually tune.** As of 2026-12-20, OpenAI's self-serve fine-tuning is closed and the Gemini API has no tunable model; Google offers tuning of Gemini on its cloud platform instead, and open-weight models can be tuned anywhere. ([OpenAI deprecations](https://developers.openai.com/api/docs/deprecations), [Gemini API: Fine-tuning](https://ai.google.dev/gemini-api/docs/model-tuning), [Google Cloud: Tuning](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning))
+5. **Check where you can actually tune.** As of 2026-12-23, OpenAI's self-serve fine-tuning is closed and the Gemini API has no tunable model; Google offers tuning of Gemini on its cloud platform instead, and open-weight models can be tuned anywhere. ([OpenAI deprecations](https://developers.openai.com/api/docs/deprecations), [Gemini API: Fine-tuning](https://ai.google.dev/gemini-api/docs/model-tuning), [Google Cloud: Tuning](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning))
 
 ## Going deeper
 **Kinds of tuning** (as of 2026-12-20): supervised fine-tuning trains on input and ideal-output pairs; preference tuning trains on pairs of a better and a worse answer; reinforcement fine-tuning scores the model's own attempts with a grader or reward function. Google Cloud lists all three for Gemini, plus tuning for open models, embeddings and translation. ([Google Cloud: Tuning](https://docs.cloud.google.com/gemini/platform/models/tuning))
@@ -41,4 +41,5 @@ Fine-tuning means training an existing AI model a bit more on your own examples,
 - [Evals](evals.md) and [RAG](rag.md), in this playbook (beginner)
 
 ## Changelog
+- 2026-12-23: Rechecked against sources; no factual changes.
 - 2026-12-20: Page created.

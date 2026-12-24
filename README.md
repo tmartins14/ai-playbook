@@ -26,7 +26,7 @@ flowchart LR
 
 | Region | What you'll find | Start with |
 | --- | --- | --- |
-| [AI tools](tools/) | The everyday AI apps: what each is good at, who it's for, what it costs | [Claude](tools/claude.md), [ChatGPT](tools/chatgpt.md), [Gemini](tools/gemini.md), [Grok](tools/grok.md) |
+| [AI tools](tools/) | The everyday AI apps: what each is good at, who it's for, what it costs | [Claude](tools/claude.md), [ChatGPT](tools/chatgpt.md), [Gemini](tools/gemini.md), [Grok](tools/grok.md), [Meta AI](tools/meta-ai.md) |
 | [Agent tools](agents/) | AI that does multi-step work for you: coding agents, desktop agents, personal agents | [Claude Code](agents/claude-code.md) |
 | [AI engineering](engineering/) | How to get good results: prompting, context, evals, RAG, fine-tuning | [Prompting](engineering/prompting.md), [Context](engineering/context.md), [Models and effort](engineering/models-and-effort.md), [Evals](engineering/evals.md), [RAG](engineering/rag.md), [Fine-tuning](engineering/fine-tuning.md), [Agent design](engineering/agent-design.md) |
 | [Models and use cases](models/) | Which model for which job, from which company, at what price | [The models table](models/README.md) |

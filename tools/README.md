@@ -8,7 +8,7 @@ The everyday AI apps you chat with. Most now also do tasks for you; those agent 
 | ChatGPT | OpenAI | General questions, voice, images, coding | [ChatGPT](chatgpt.md) |
 | Gemini | Google | People who live in Google apps and Android | [Gemini](gemini.md) |
 | Grok | xAI (SpaceXSI) | What people are saying on X right now | [Grok](grok.md) |
-| Meta AI | Meta | WhatsApp, Instagram, Messenger and Meta glasses users | Coming. [Newsroom](https://about.fb.com/news/) |
+| Meta AI | Meta | WhatsApp, Instagram, Messenger and Meta glasses users | [Meta AI](meta-ai.md) |
 | GitHub Copilot | Microsoft / GitHub | Developers inside their code editor | Coming. [Changelog](https://github.blog/changelog/) |
 
 **Which one should I use?** For most people, any of the first three is fine; pick the one built into apps you already use, and learn to [prompt it well](../engineering/prompting.md). That matters more than the brand.

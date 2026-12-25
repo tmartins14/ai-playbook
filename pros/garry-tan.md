@@ -1,5 +1,5 @@
 # Garry Tan
-Last checked: 2026-12-23
+Last checked: 2026-12-24
 
 ## Who
 President and CEO of Y Combinator, and a hands-on builder who shares his own AI coding setup. ([gstack](https://github.com/garrytan/gstack))
@@ -9,6 +9,7 @@ President and CEO of Y Combinator, and a hands-on builder who shares his own AI 
 - Sharing exact setups so others can copy a working process, not just tips. ([gstack](https://github.com/garrytan/gstack))
 
 ## Latest
+- 2026-12-24: gstack 1.114.1.0 has one top model from a different AI company read a whole `/autoplan` plan before you approve it, and brings you any serious point the two disagree on. The notes also report that its shorter `/qa` instructions cost about half as much in a small test, while plain Claude Code was still about twice as fast and cheap. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-12-23: gstack 1.114.0.0 cuts AI code review down to two reviewers, one attacking the change and one from a second model, and skips review for changes that can be undone. Fix loops no longer stop at a set count, so the notes warn that long unattended runs can cost more. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-12-22: gstack 1.113.2.0 blocks landing a change in several cases where a serious review finding was still open; the notes call it a partial fix. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-12-18: gstack 1.113.1.0 adds a principle to its ETHOS file: a failed evaluation is an engineering lead to diagnose, not a reason to weaken the check, rerun until green or ship unverified. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
@@ -17,6 +18,7 @@ President and CEO of Y Combinator, and a hands-on builder who shares his own AI 
 - Ongoing: gstack keeps shipping releases. ([gstack](https://github.com/garrytan/gstack))
 
 ## Changelog
+- 2026-12-24: Added gstack 1.114.1.0.
 - 2026-12-23: Added gstack 1.114.0.0.
 - 2026-12-22: Added gstack 1.113.2.0.
 - 2026-12-21: Checked; no notable new items.

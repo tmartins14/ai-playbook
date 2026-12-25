@@ -1,5 +1,5 @@
 # Agent design
-Last checked: 2026-12-21 · Level: everyone → builders
+Last checked: 2026-12-24 · Level: everyone → builders
 
 ## In plain English
 A chatbot answers. An agent acts: it is an AI model given tools (search, files, email, a browser, code) and left to decide which to use, step by step, until a task is done. Designing one means choosing how much freedom to give it, which tools it gets, how it checks its own work, and where a person has to say yes before it goes further. Most of the craft is restraint: the simplest setup that does the job is usually the most reliable one. If a fixed recipe of steps works, you don't need an agent at all.
@@ -15,7 +15,7 @@ A chatbot answers. An agent acts: it is an AI model given tools (search, files, 
 3. **Get one agent working before adding more.** OpenAI recommends pushing a single agent as far as it goes, and splitting into several only when instructions or tools get too tangled for one. ([OpenAI guide](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/))
 4. **Give it few, well-described tools.** Build tools for the jobs that matter rather than wrapping every API endpoint, describe each one as you would to a new hire, and use clear parameter names. ([Anthropic Engineering, 2025-09-11](https://www.anthropic.com/engineering/writing-tools-for-agents))
 5. **Let it check its own work.** Agents do better in a loop of gather context, act, verify, repeat. Verification can be rules (a linter or tests), a screenshot to look at, or another model judging against criteria. ([Claude, 2025-09-29](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk))
-6. **Make a person approve the risky steps.** Hand control back when the agent keeps failing or before anything sensitive or irreversible, such as payments, refunds or cancellations. ([OpenAI guide](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/))
+6. **Make a person approve the risky steps.** Hand control back when the agent keeps failing or before anything sensitive or irreversible, such as payments, large refunds or cancellations. ([OpenAI guide](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/))
 7. **Test in a sandbox first.** Autonomy costs more and errors compound over many steps, so test heavily somewhere safe before real use. ([Anthropic Engineering](https://www.anthropic.com/engineering/building-effective-agents))
 
 ## Going deeper
@@ -30,7 +30,7 @@ A chatbot answers. An agent acts: it is an AI model given tools (search, files, 
 
 **Tool design** ([Anthropic Engineering, 2025-09-11](https://www.anthropic.com/engineering/writing-tools-for-agents)):
 - Combine multi-step chores into one tool (one `schedule_event` instead of separate list and create calls).
-- Prefix related tools by service, such as `asana_search`, so the agent picks the right one.
+- Name related tools by service, such as `asana_search`, so the agent picks the right one. Whether the service name works better at the start or the end varies by model, so test it.
 - Return names and plain text rather than opaque IDs, and offer a concise or detailed response mode. In Anthropic's example the concise reply used about a third of the tokens.
 - Paginate, filter or truncate large results with sensible defaults; Claude Code caps a tool response at 25,000 tokens by default (as of 2025-09-11).
 - Write error messages that tell the agent what to do next.
@@ -40,9 +40,12 @@ A chatbot answers. An agent acts: it is an AI model given tools (search, files, 
 
 **Frameworks.** Agent SDKs help you start fast but can hide the actual prompts and responses, which makes debugging harder. Anthropic suggests starting with the model API directly and reading a framework's code before relying on it. ([Anthropic Engineering](https://www.anthropic.com/engineering/building-effective-agents))
 
+**A worked example.** xAI says two engineers built its Grok Android app with agents merging 6,806 pull requests in a month. Coordinator agents only routed work; separate workers wrote, reviewed and tested it. Every change had to pass automated tests, a review by an agent that wrote none of it, and a run on a device, and only small changes could merge without going to the top coordinator. These are the company's own figures. ([Grok, 2026-12-22](https://grok.com/news/how-we-built-grok-android))
+
 **Context.** Long-running agents run out of room; sub-agents with clean context windows, compaction and notes kept outside the conversation are covered in [Context](context.md). ([Claude](https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk))
 
 ## What the pros say
+- 2026-12-23: Vaibhav Srivastav of OpenAI says to settle what a good result is, and how it's measured, before starting an agent on an hours-long run, and to keep its guardrails in the project's `AGENTS.md`. ([Latent Space](https://latent.space/p/openai-agentic-modes/))
 - 2026-12-18: Garry Tan's gstack adds a principle that a failed evaluation is an engineering lead to diagnose, not a reason to weaken the check, rerun until it passes or ship unverified. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-09-17: Matt Pocock compares coding agents to the amnesiac lead in *Memento*: each session starts fresh, so the codebase and its docs have to carry what the agent needs to know. ([Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock))
 
@@ -56,4 +59,5 @@ A chatbot answers. An agent acts: it is an AI model given tools (search, files, 
 - [Claude Code](../agents/claude-code.md), a working coding agent to learn from (beginner)
 
 ## Changelog
+- 2026-12-24: Refreshed against sources; corrected the tool-naming advice and the refund example; added xAI's Android example and advice on long runs.
 - 2026-12-21: Page created.

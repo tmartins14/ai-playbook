@@ -1,5 +1,5 @@
 # Andrej Karpathy
-Last checked: 2026-12-21
+Last checked: 2026-12-24
 
 ## Who
 AI researcher and educator, previously at OpenAI and Tesla, known for clear teaching videos and small open-source projects that show how models work from scratch. ([GitHub](https://github.com/karpathy))
@@ -13,6 +13,7 @@ AI researcher and educator, previously at OpenAI and Tesla, known for clear teac
 - 2025-10: Long interview on agents, education and timelines. ([Dwarkesh Podcast](https://dwarkesh.com/p/andrej-karpathy))
 
 ## Changelog
+- 2026-12-24: Checked; no notable new items.
 - 2026-12-21: Replaced a news-site citation (Tier 3, and timing out in the link check) with Simon Willison's quote of Karpathy's own post.
 - 2026-12-19: Checked; no notable new items.
 - 2026-12-16: Page created.

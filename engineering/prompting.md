@@ -1,5 +1,5 @@
 # Prompting
-Last checked: 2026-12-21 · Level: everyone → builders
+Last checked: 2026-12-25 · Level: everyone → builders
 
 ## In plain English
 A prompt is what you type to an AI. The AI can't read your mind, so it fills any gaps with a safe, generic guess. Good prompting means removing the guesswork: say what you want, who it's for, why, and what "good" looks like. Most bad answers come from short, vague requests, not from a bad AI.
@@ -19,9 +19,10 @@ A prompt is what you type to an AI. The AI can't read your mind, so it fills any
 7. **Iterate.** Treat the first answer as a draft and say what to change. Split a big job into steps. ([Anthropic](https://claude.com/resources/articles/best-practices-for-prompt-engineering))
 
 ## Going deeper
-- **Structure long prompts.** Headings or XML-style tags separate instructions from pasted material. Anthropic now says tags are optional with current models; clear headings work as well for most tasks. ([Anthropic](https://claude.com/resources/articles/best-practices-for-prompt-engineering))
-- **Roles are overrated.** Stating the perspective you want ("focus on risk") usually beats a heavy persona ("you are a world-class analyst"). ([Anthropic](https://claude.com/resources/articles/best-practices-for-prompt-engineering))
-- **Prompts are model-specific.** Each lab publishes guidance tuned to its current models; check the vendor's guide when you switch. ([Claude docs](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview), [OpenAI docs](https://developers.openai.com/api/docs/guides/prompt-engineering))
+- **Structure long prompts.** Headings or XML-style tags separate instructions from pasted material. Anthropic's two guides differ here: its blog says tags are optional with current models and clear headings work as well, while its developer docs still recommend tags for prompts that mix instructions, context and examples. ([Anthropic](https://claude.com/resources/articles/best-practices-for-prompt-engineering), [Claude docs](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices))
+- **Keep roles light.** Stating the perspective you want ("focus on risk") usually beats a heavy persona ("you are a world-class analyst"). For apps, the docs say even one sentence of role in the system prompt helps. ([Anthropic](https://claude.com/resources/articles/best-practices-for-prompt-engineering), [Claude docs](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices))
+- **Put long documents first.** For inputs over about 20,000 tokens, place the documents near the top and your question at the end, and ask for relevant quotes before the answer. ([Claude docs](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices))
+- **Prompts are model-specific.** Each lab publishes guidance tuned to its current models; check the vendor's guide when you switch. ([Claude docs](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), [OpenAI docs](https://developers.openai.com/api/docs/guides/prompt-engineering))
 - **Prompting is now one part of context engineering**: everything the model sees, not only your instructions. See [Context](context.md). ([Anthropic Engineering](https://anthropic.com/engineering/effective-context-engineering-for-ai-agents))
 
 ## What the pros say
@@ -35,6 +36,7 @@ A prompt is what you type to an AI. The AI can't read your mind, so it fills any
 - [Effective context engineering for AI agents](https://anthropic.com/engineering/effective-context-engineering-for-ai-agents), Anthropic (advanced)
 
 ## Changelog
+- 2026-12-25: Refreshed against sources. Corrected the XML tags and roles points, where Anthropic's blog and developer docs differ; added long-document ordering.
 - 2026-12-21: Refreshed against sources; no changes needed.
 - 2026-12-19: Refreshed against sources; no changes needed.
 - 2026-12-16: Page created.

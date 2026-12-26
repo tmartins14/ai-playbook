@@ -1,5 +1,5 @@
 # Claude
-Last checked: 2026-12-22 · Level: everyone → builders
+Last checked: 2026-12-25 · Level: everyone → builders
 
 ## In plain English
 Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop and on your phone, give it files, and have it write, summarise, analyse and code. Paid plans add agents that work on tasks for you, such as Cowork and Duet.
@@ -10,7 +10,7 @@ Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop 
 - Building slides, documents or small apps without coding.
 
 ## What it's good and bad at
-- **The Claude family.** Claude is a set of apps on one account: chat, [Cowork](../agents/README.md) for multi-step office work, [Duet](../agents/README.md) as a proactive personal agent, and [Claude Code](../agents/claude-code.md) for software. ([Cowork](https://www.claude.com/cowork), [Duet](https://www.claude.com/resources/articles/claude-duet))
+- **The Claude family.** Claude is a set of apps on one account: chat, [Cowork](../agents/claude-cowork.md) for multi-step office work (merging into chat since 2026-09-16, so you may not see it as a separate option), [Duet](../agents/README.md) as a proactive personal agent, and [Claude Code](../agents/claude-code.md) for software. ([Cowork](https://www.claude.com/cowork), [Cowork and chat merge](https://claude.com/blog/cowork-is-now-claude), [Duet](https://www.claude.com/resources/articles/claude-duet))
 - **Office work.** Claude for Microsoft 365 works inside Word and PowerPoint; in December 2026 PowerPoint gained parallel slide building and Word a single list of redlines. ([Claude changelog](https://claude.com/changelog))
 - **Design and slides** are built into Claude itself since 2026-12-14; the separate Claude Design site closed. ([Claude changelog](https://claude.com/changelog))
 - **Sheets, whiteboards and motion.** Claude Sheets (trackers, budgets, models you edit together) and Claude Whiteboards are generally available, and Claude Motion animates charts and text on Team and Enterprise (all 2026-12-17). ([Claude changelog](https://claude.com/changelog))
@@ -38,6 +38,7 @@ Claude is Anthropic's AI assistant. You can chat with it on the web, on desktop 
 - [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview) (advanced)
 
 ## Changelog
+- 2026-12-25: Noted that Cowork and chat are merging; linked the new Cowork page.
 - 2026-12-22: Added project messaging and Simon Willison's first take on the 5.6 models.
 - 2026-12-21: Added Opus 5.6, Sonnet 5.6 and 3D Builds.
 - 2026-12-21: Refreshed against sources (models, API dates and retirements confirmed); added file transfer with connectors.

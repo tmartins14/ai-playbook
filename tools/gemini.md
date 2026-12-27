@@ -1,5 +1,5 @@
 # Gemini
-Last checked: 2026-12-21 · Level: everyone → builders
+Last checked: 2026-12-26 · Level: everyone → builders
 
 ## In plain English
 Gemini is Google's AI assistant. You can type or talk to it on the web, on your phone and on a Mac or Windows computer, and it can work with Google apps you already use, such as Gmail and Calendar. Like its rivals, it now does tasks as well as answering questions: it can organise your calendar, draft replies or fill in forms, and it asks before important steps. There is a free version, and paid plans mostly buy you more usage and stronger models.
@@ -31,7 +31,7 @@ Usage refreshes every five hours until you reach a weekly limit. ([Gemini limits
 
 ## Going deeper
 - **Which model you get.** Gemini Helium (2026-12-18) is rolling out to everyone in the app and is the default for the new agent. Free users get it only when automatic selection decides a prompt needs it; Google says most free prompts go to the lighter Flash-Lite. ([Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/))
-- **Bigger models are paid.** Gemini 4 Argon is in Pro and Ultra; Gemini 4 Carbon is Ultra only. ([Argon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/), [Carbon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/))
+- **Bigger models are paid.** Pro and Ultra subscribers can pick Gemini 4 Neon. Gemini 4 Carbon was announced for Ultra only. ([Neon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/), [Carbon](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/))
 - **Context differs by plan, not just by model.** The free app holds 32,000 tokens, so a long document that fits on Pro may not fit on Free. See [Context](../engineering/context.md). ([Gemini limits](https://support.google.com/gemini/answer/16275805?hl=en))
 - **Where the agent runs.** Its background web work happens in isolated virtual machines on Google Cloud, and sending messages or buying things needs your confirmation. ([Google](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/))
 - **How long chats are kept.** Saved history deletes itself after 18 months by default, adjustable to 3 or 36 months or never. With history off, chats still stay with your account for about two months. ([Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961?hl=en))
@@ -49,4 +49,5 @@ Usage refreshes every five hours until you reach a weekly limit. ([Gemini limits
 - [Introducing Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/), Google (advanced)
 
 ## Changelog
+- 2026-12-26: Refreshed against sources; Gemini 4 Neon replaces Argon as the model listed for Pro and Ultra, because Google's plans page no longer names Argon.
 - 2026-12-21: Page created.

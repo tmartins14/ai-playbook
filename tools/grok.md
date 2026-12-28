@@ -1,5 +1,5 @@
 # Grok
-Last checked: 2026-12-22 · Level: everyone → builders
+Last checked: 2026-12-27 · Level: everyone → builders
 
 ## In plain English
 Grok is the AI assistant from xAI, the company now called SpaceX Super Intelligence (SpaceXSI). You can use it on its own website and phone apps, or inside X, the social network formerly called Twitter. Its main difference from rivals is that it can search public posts on X as well as the web, which helps when you want to know what people are saying right now. It also does the usual things: chat, voice, reading your files, and making images and video. There is a free version, and paid plans bundle Grok with X's own paid features.
@@ -28,11 +28,11 @@ Grok is the AI assistant from xAI, the company now called SpaceX Super Intellige
 | Super | $100 | 15x Plus usage, all features |
 | Ultra | $200 | 50x Plus usage, all features |
 
-People on an older SuperGrok or X Premium plan keep it, at the same price, unless they choose to switch. ([The X Subscription](https://grok.com/news/x-subscription), [pricing](https://x.ai/pricing))
+People on an older SuperGrok or X Premium plan keep it, at the same price, unless they choose to switch. ([The X Subscription](https://grok.com/news/x-subscription), [pricing](https://grok.com/pricing))
 
 ## Going deeper
 - **Names to keep straight.** Grok is the chat app. Grok Build is the coding product; Cursor was renamed Grok Build on 2026-11-30. Grok Bot is a separate agent with its own cloud computer that keeps working in the background. ([Cursor is now Grok Build](https://grok.com/news/cursor-is-now-grok-build), [Grok Bot FAQ](https://docs.grok.com/grok-bot/faq))
-- **One shared allowance.** Paid plans draw on a single weekly pool across Grok products. Video and long coding runs use it faster, and so does voice, which counts idle time too. When it runs out, paid features pause until it resets or you buy credits. ([Grok FAQ](https://docs.grok.com/grok/faq))
+- **One shared allowance.** Paid plans draw on a single weekly pool across Grok products. Video and long coding runs use it faster, and so does voice, which counts idle time too. When it runs out, paid features pause until it resets or you buy credits, but free-level chat and voice still work. ([Grok FAQ](https://docs.grok.com/grok/faq))
 - **Which model you get.** Since 2026-10-03, Grok 4.7 powers Expert mode on grok.com, and Fast mode for paying users. ([Grok changelog](https://grok.com/release-notes))
 - **For developers.** Grok 4.7 has a 500,000-token context window, costs $2 / $6 per million input / output tokens, and has four reasoning effort levels, with high as the default. Web search and X search are available as tools. See [Models](../models/README.md). ([Grok models](https://docs.grok.com/developers/models), [Grok 4.7 guide](https://docs.grok.com/developers/grok-4-7))
 - **Sudden traffic spikes are throttled.** Since 2026-12-14 a sharp jump in API use can return a 429 error with the code `slow_down`, so ramp up gradually. ([Grok API release notes](https://docs.grok.com/developers/release-notes))
@@ -53,4 +53,5 @@ Both are from 2025 and concern older Grok models.
 - [Grok models and pricing](https://docs.grok.com/developers/models), for the API (advanced)
 
 ## Changelog
+- 2026-12-27: Re-checked against sources; added what still works after the weekly allowance runs out and updated the pricing link, which had moved.
 - 2026-12-22: Page created.

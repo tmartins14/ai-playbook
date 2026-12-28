@@ -27,7 +27,7 @@ flowchart LR
 | Region | What you'll find | Start with |
 | --- | --- | --- |
 | [AI tools](tools/) | The everyday AI apps: what each is good at, who it's for, what it costs | [Claude](tools/claude.md), [ChatGPT](tools/chatgpt.md), [Gemini](tools/gemini.md), [Grok](tools/grok.md), [Meta AI](tools/meta-ai.md), [GitHub Copilot](tools/copilot.md) |
-| [Agent tools](agents/) | AI that does multi-step work for you: coding agents, desktop agents, personal agents | [Claude Code](agents/claude-code.md), [Claude Cowork](agents/claude-cowork.md), [Claude Duet](agents/claude-duet.md) |
+| [Agent tools](agents/) | AI that does multi-step work for you: coding agents, desktop agents, personal agents | [Claude Code](agents/claude-code.md), [Claude Cowork](agents/claude-cowork.md), [Claude Duet](agents/claude-duet.md), [Codex](agents/codex.md) |
 | [AI engineering](engineering/) | How to get good results: prompting, context, evals, RAG, fine-tuning | [Prompting](engineering/prompting.md), [Context](engineering/context.md), [Models and effort](engineering/models-and-effort.md), [Evals](engineering/evals.md), [RAG](engineering/rag.md), [Fine-tuning](engineering/fine-tuning.md), [Agent design](engineering/agent-design.md) |
 | [Models and use cases](models/) | Which model for which job, from which company, at what price | [The models table](models/README.md) |
 | [From the pros](pros/) | What leading practitioners are saying and building, latest first | [Karpathy](pros/andrej-karpathy.md), [Garry Tan](pros/garry-tan.md), [Matt Pocock](pros/matt-pocock.md), [Lauren Tan](pros/lauren-tan.md) |
@@ -41,7 +41,7 @@ flowchart LR
 - **...have AI do a task for me, not just answer** → [Agent tools](agents/)
 - **...hand off office work like reports, spreadsheets and decks** → [Claude Cowork](agents/claude-cowork.md)
 - **...have an assistant that watches my email and calendar** → [Claude Duet](agents/claude-duet.md)
-- **...automate coding** → [Claude Code](agents/claude-code.md)
+- **...automate coding** → [Claude Code](agents/claude-code.md) or [Codex](agents/codex.md)
 - **...know which model to use and what it costs** → [Models](models/README.md), then [Models and effort](engineering/models-and-effort.md)
 - **...understand why an AI "forgets" or goes off track in long chats** → [Context](engineering/context.md)
 - **...test whether an AI is actually doing the job** → [Evals](engineering/evals.md)

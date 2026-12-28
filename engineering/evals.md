@@ -1,5 +1,5 @@
 # Evals
-Last checked: 2026-12-22 · Level: everyone → builders
+Last checked: 2026-12-27 · Level: everyone → builders
 
 ## In plain English
 An eval is a test for AI output. You collect real examples of what you want the AI to handle, decide what a good answer looks like for each, and check the AI's answers against that, ideally automatically. Without evals, every change to a prompt or model is a guess judged by how a few answers "feel". With them, you can tell whether a change made things better or quietly broke something that used to work. Anyone can start one with a spreadsheet of 20 examples and a pass or fail column.
@@ -51,6 +51,7 @@ An eval is a test for AI output. You collect real examples of what you want the 
 - [Models and effort](models-and-effort.md), test settings on your own data (beginner)
 
 ## Changelog
+- 2026-12-27: Re-checked against sources; no changes needed.
 - 2026-12-22: Re-checked against sources. Added the benchmarks post and OpenAI's Evals shutdown; dropped an OpenAI citation that didn't support the text-similarity point.
 - 2026-12-19: Added Garry Tan's gstack principle on failed evals.
 - 2026-12-18: Page created.

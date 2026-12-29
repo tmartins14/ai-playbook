@@ -1,5 +1,5 @@
 # RAG
-Last checked: 2026-12-22 · Level: everyone → builders
+Last checked: 2026-12-28 · Level: everyone → builders
 
 ## In plain English
 RAG stands for "retrieval-augmented generation". Before the AI answers, a search step finds the few passages from your own documents that look relevant and pastes them in with your question, so the answer comes from your material and not only from what the model learned in training. It's how "chat with your files" and company help bots work. The answer can only be as good as what the search finds: if the right passage isn't retrieved, the AI will guess or say it doesn't know. For small collections, you often don't need RAG at all, because the whole thing fits in the AI's context.
@@ -22,13 +22,13 @@ RAG stands for "retrieval-augmented generation". Before the AI answers, a search
 
 **Contextual retrieval, by the numbers** (Anthropic, 2024-09-19, measured as top-20 retrieval failures): contextual embeddings cut failures by 35%; adding contextual BM25 by 49%; adding a reranker by 67%. Passing 20 chunks beat 5 or 10 in their tests. With prompt caching, generating the context notes cost about $1.02 per million document tokens. ([Anthropic Engineering](https://www.anthropic.com/engineering/contextual-retrieval))
 
-**Knobs that matter** (as of 2026-12-19):
-- **Chunk size and overlap.** Both are configurable in the managed tools; OpenAI's docs show 1,200-token chunks with 200 overlap as one setting, Gemini's show 200 with 20. Test on your own data. ([OpenAI docs](https://developers.openai.com/api/docs/guides/retrieval), [Gemini API](https://ai.google.dev/gemini-api/docs/file-search))
+**Knobs that matter** (as of 2026-12-28):
+- **Chunk size and overlap.** Both are configurable in the managed tools. OpenAI splits files into 800-token chunks with 400 overlap unless you change it; Gemini's docs show 200 with 20 as an example. Test on your own data. ([OpenAI docs](https://developers.openai.com/api/docs/guides/retrieval), [Gemini API](https://ai.google.dev/gemini-api/docs/file-search))
 - **Metadata filters.** Tag files (team, date, product) and filter before searching, so results come from the right subset. ([OpenAI docs](https://developers.openai.com/api/docs/guides/retrieval))
 - **Query rewriting.** OpenAI's search can rewrite a chatty question into a better search query. ([OpenAI docs](https://developers.openai.com/api/docs/guides/retrieval))
 - **Embedding model.** Anthropic doesn't make one; its docs point to Voyage AI and list dataset domain, speed and customization as the things to weigh. ([Claude docs: Embeddings](https://platform.claude.com/docs/en/build-with-claude/embeddings))
 
-**Costs and limits** (as of 2026-12-19): OpenAI vector storage is free up to 1 GB, then $0.10 per GB per day, and search returns 10 results by default, up to 50. Gemini File Search storage and query embeddings are free; you pay for embeddings at indexing time and for retrieved text as normal input tokens. ([OpenAI docs](https://developers.openai.com/api/docs/guides/retrieval), [Gemini API](https://ai.google.dev/gemini-api/docs/file-search))
+**Costs and limits** (as of 2026-12-28; Gemini from a copy of the page fetched in early November): OpenAI vector storage is free up to 1 GB, then $0.10 per GB per day, and search returns 10 results by default, up to 50. Gemini File Search storage and query embeddings are free; you pay for embeddings at indexing time and for retrieved text as normal input tokens. ([OpenAI docs](https://developers.openai.com/api/docs/guides/retrieval), [Gemini API](https://ai.google.dev/gemini-api/docs/file-search))
 
 **Evaluating it:** score retrieval as search, with recall@k (did the right passages make the top k), precision@k and MRR (how high the first right passage ranks). Then judge the answers: is each one supported by the retrieved text, and does it address the question. You can build a test set by pulling facts from your documents and writing questions they answer. See [Evals](evals.md). ([Hamel Husain and Shreya Shankar](https://hamel.dev/blog/posts/evals-faq/how-should-i-approach-evaluating-my-rag-system.html))
 
@@ -44,5 +44,6 @@ RAG stands for "retrieval-augmented generation". Before the AI answers, a search
 - [Context](context.md), why stuffing everything in has limits too (beginner)
 
 ## Changelog
+- 2026-12-28: Re-checked against sources. Replaced OpenAI's example chunk setting with its actual default (800 tokens, 400 overlap). The Gemini File Search page was again a copy from early November.
 - 2026-12-22: Re-checked against sources; no facts changed. The Gemini File Search page could only be read as a copy from early November.
 - 2026-12-19: Page created.

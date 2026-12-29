@@ -1,5 +1,5 @@
 # Garry Tan
-Last checked: 2026-12-27
+Last checked: 2026-12-28
 
 ## Who
 President and CEO of Y Combinator, and a hands-on builder who shares his own AI coding setup. ([gstack](https://github.com/garrytan/gstack))
@@ -9,6 +9,7 @@ President and CEO of Y Combinator, and a hands-on builder who shares his own AI 
 - Sharing exact setups so others can copy a working process, not just tips. ([gstack](https://github.com/garrytan/gstack))
 
 ## Latest
+- 2026-12-28: gstack 1.116.1.0 includes security fixes and asks everyone to update. If you use its side panel in your own Chrome, you now have to connect it once with a key. In Codex, its review skill now repairs the serious bugs it finds instead of only listing them. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-12-27: gstack 1.116.0.0 cuts `/gstack-ship`, which takes a branch to a pull request, from about twenty steps to six. Routine changes no longer get an AI reviewer; changes that would still do harm after being undone, such as deleted data, get two. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-12-27: The same release reports a test of its cheaper `/review` on 19 pull requests. It found 35 serious problems at $1.33 a run, one plain review by the same model found 25 at $0.46, and four plain reviews together found 44 at $1.84. The notes call the comparison with four plain reviews unclear. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-12-25: gstack 1.115.0.0 deletes its `/qa` and `/design-review` skills because plain requests did about as well or better for less money. In his team's tests, `/qa` and plain Claude Code each found 57 of 60 planted bugs, with `/qa` taking about twice the time and cost. The notes on [deleted skills](https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md) spell out what the tests can't show. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
@@ -22,6 +23,7 @@ President and CEO of Y Combinator, and a hands-on builder who shares his own AI 
 - Ongoing: gstack keeps shipping releases. ([gstack](https://github.com/garrytan/gstack))
 
 ## Changelog
+- 2026-12-28: Added gstack 1.116.1.0.
 - 2026-12-27: Added gstack 1.116.0.0.
 - 2026-12-26: Checked; no notable new items.
 - 2026-12-25: Added gstack 1.115.0.0.

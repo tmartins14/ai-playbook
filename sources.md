@@ -10,7 +10,7 @@ Cited for what shipped and what a product does.
 
 | Platform | Source | Feeds region |
 | --- | --- | --- |
-| Claude apps, Cowork, Duet, Claude Code | [Claude changelog](https://claude.com/changelog) | tools, agents |
+| Claude apps, Cowork, Duet, Claude Code | [Claude changelog](https://claude.com/changelog), [RSS](https://claude.com/changelog/rss.xml) | tools, agents |
 | Claude API and models | [Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/overview) | models, engineering |
 | Claude Code | [CHANGELOG.md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md), [releases feed](https://github.com/anthropics/claude-code/releases.atom) | agents |
 | Anthropic | [News](https://www.anthropic.com/news), [Engineering blog](https://www.anthropic.com/engineering) | engineering, models |
@@ -23,7 +23,7 @@ Cited for what shipped and what a product does.
 | Gemini CLI | [Releases feed](https://github.com/google-gemini/gemini-cli/releases.atom) | agents |
 | Grok, Grok Build, Grok Bot | [Grok news](https://grok.com/news) (the active product feed), [Grok app changelog](https://grok.com/release-notes) | tools, agents |
 | xAI models, Grok API | [xAI news](https://spacexsi.com/news) (moved from x.ai/news; no posts since 2026-10), [Grok API release notes](https://docs.grok.com/developers/release-notes) | tools, models |
-| Meta AI, Muse | [Meta newsroom](https://about.fb.com/news/), [Meta AI Research](https://research.meta.ai/) (the active model feed), [Muse Code changelog](https://dev.meta.ai/docs/muse-code/changelog), [Meta Model API pricing](https://dev.meta.ai/docs/pricing-rate-limits), [Meta AI blog](https://ai.meta.com/blog/) (no posts since 2026-07) | tools, agents, models |
+| Meta AI, Muse | [Meta newsroom](https://about.fb.com/news/), [Meta AI Research](https://research.meta.ai/) (the active model feed), [Muse Code changelog](https://dev.meta.ai/docs/muse-code/changelog), [Meta Model API pricing](https://dev.meta.ai/docs/pricing-rate-limits), [Muse Help Center](https://meta.com/help/artificial-intelligence/1303670544995562), [Meta AI blog](https://ai.meta.com/blog/) (no posts since 2026-07) | tools, agents, models |
 | GitHub Copilot | [GitHub changelog, Copilot label](https://blog.github.com/changelog/label/copilot/) (the unfiltered page can be served days old), [Copilot docs](https://docs.github.com/en/copilot) ([source files](https://github.com/github/docs/tree/main/content/copilot), newer than fetched copies) | tools, agents |
 
 ## Tier 2: practitioners (weekly)

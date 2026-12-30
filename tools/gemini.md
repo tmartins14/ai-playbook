@@ -11,7 +11,7 @@ Gemini is Google's AI assistant. You can type or talk to it on the web, on your 
 
 ## What it's good and bad at
 - **A lot is free.** Deep Research, Canvas, image generation, slide generation, connected apps and Tasks are listed for people with no paid plan; video generation, the daily brief and scheduled actions need one. ([Gemini limits](https://support.google.com/gemini/answer/16275805?hl=en))
-- **An agent that keeps going.** Since 2026-12-14, Gemini agent works in one ongoing conversation: it gives a morning rundown, flags urgent email and double-bookings, drafts Gmail replies and organises Calendar. It is free for eligible adults in the US, Canada, Australia and South Korea, with more countries planned for early 2027. ([Google](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/))
+- **An agent that keeps going.** Since 2026-12-14, Gemini agent works in one ongoing conversation: it gives a morning rundown, flags urgent email and double-bookings, drafts Gmail replies and organises Calendar. It is free for eligible adults in the US, Canada, Australia and South Korea, with more countries planned for early 2027. See [Gemini agent](../agents/gemini-agent.md). ([Google](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/))
 - **Voice that does things.** Gemini Live can take several to-dos in one conversation and carry on after you hang up. Those task features exclude the EEA, UK, Switzerland and Nigeria. ([Gemini release notes](https://gemini.google/release-notes/))
 - **Computer use on Mac.** It can click and type in Mac apps and websites, and opened to free users on 2026-12-15 in some countries. Google warns that some actions can't be undone, and that untrusted content on screen could manipulate it. ([Gemini release notes](https://gemini.google/release-notes/), [Gemini Help](https://support.google.com/gemini/answer/18956635?hl=en-GB))
 - **It can be wrong.** Google says Gemini can present inaccurate information as fact, and that you shouldn't rely on it for medical, legal or financial advice. ([Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961?hl=en))
@@ -49,5 +49,6 @@ Usage refreshes every five hours until you reach a weekly limit. ([Gemini limits
 - [Introducing Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/), Google (advanced)
 
 ## Changelog
+- 2026-12-29: Linked the new Gemini agent page; other facts not re-checked.
 - 2026-12-26: Refreshed against sources; Gemini 4 Neon replaces Argon as the model listed for Pro and Ultra, because Google's plans page no longer names Argon.
 - 2026-12-21: Page created.

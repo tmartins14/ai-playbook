@@ -31,7 +31,7 @@ Grok is the AI assistant from xAI, the company now called SpaceX Super Intellige
 People on an older SuperGrok or X Premium plan keep it, at the same price, unless they choose to switch. ([The X Subscription](https://grok.com/news/x-subscription), [pricing](https://grok.com/pricing))
 
 ## Going deeper
-- **Names to keep straight.** Grok is the chat app. Grok Build is the coding product; Cursor was renamed Grok Build on 2026-11-30. Grok Bot is a separate agent with its own cloud computer that keeps working in the background. ([Cursor is now Grok Build](https://grok.com/news/cursor-is-now-grok-build), [Grok Bot FAQ](https://docs.grok.com/grok-bot/faq))
+- **Names to keep straight.** Grok is the chat app. Grok Build is the coding product; Cursor was renamed Grok Build on 2026-11-30. Grok Bot is a separate agent with its own cloud computer that keeps working in the background. See [Grok Bot](../agents/grok-bot.md). ([Cursor is now Grok Build](https://grok.com/news/cursor-is-now-grok-build), [Grok Bot FAQ](https://docs.grok.com/grok-bot/faq))
 - **One shared allowance.** Paid plans draw on a single weekly pool across Grok products. Video and long coding runs use it faster, and so does voice, which counts idle time too. When it runs out, paid features pause until it resets or you buy credits, but free-level chat and voice still work. ([Grok FAQ](https://docs.grok.com/grok/faq))
 - **Which model you get.** Since 2026-10-03, Grok 4.7 powers Expert mode on grok.com, and Fast mode for paying users. ([Grok changelog](https://grok.com/release-notes))
 - **For developers.** Grok 4.7 has a 500,000-token context window, costs $2 / $6 per million input / output tokens, and has four reasoning effort levels, with high as the default. Web search and X search are available as tools. See [Models](../models/README.md). ([Grok models](https://docs.grok.com/developers/models), [Grok 4.7 guide](https://docs.grok.com/developers/grok-4-7))
@@ -53,5 +53,6 @@ Both are from 2025 and concern older Grok models.
 - [Grok models and pricing](https://docs.grok.com/developers/models), for the API (advanced)
 
 ## Changelog
+- 2026-12-30: Linked the new Grok Bot page; other facts not re-checked.
 - 2026-12-27: Re-checked against sources; added what still works after the weekly allowance runs out and updated the pricing link, which had moved.
 - 2026-12-22: Page created.

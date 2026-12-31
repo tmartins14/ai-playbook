@@ -19,9 +19,9 @@ Cited for what shipped and what a product does.
 | OpenAI | [News](https://openai.com/news/), [API docs: prompting](https://developers.openai.com/api/docs/guides/prompt-engineering) | models, engineering |
 | Gemini app | [Gemini release notes](https://gemini.google/release-notes/) | tools, agents |
 | Gemini API | [Gemini API changelog](https://ai.google.dev/gemini-api/docs/changelog) (agent fetches served a copy from 2026-11; check the blog feed below too) | models |
-| Google models | [Google blog: Gemini models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/), [RSS](https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/) | models, tools |
+| Google models | [Google blog: Gemini models](https://blog.google/innovation-and-ai/models-and-research/gemini-models/), [RSS](https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/), [December 2026 recap](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/) (monthly; catches launches the feed misses) | models, tools |
 | Gemini CLI | [Releases feed](https://github.com/google-gemini/gemini-cli/releases.atom) | agents |
-| Grok, Grok Build, Grok Bot | [Grok news](https://grok.com/news) (the active product feed), [Grok app changelog](https://grok.com/release-notes) | tools, agents |
+| Grok, Grok Build, Grok Bot | [Grok news](https://grok.com/news) (the active product feed), [Grok app changelog](https://grok.com/release-notes), [Grok Bot docs](https://docs.grok.com/grok-bot/overview) | tools, agents |
 | xAI models, Grok API | [xAI news](https://spacexsi.com/news) (moved from x.ai/news; no posts since 2026-10), [Grok API release notes](https://docs.grok.com/developers/release-notes) | tools, models |
 | Meta AI, Muse | [Meta newsroom](https://about.fb.com/news/), [Meta AI Research](https://research.meta.ai/) (the active model feed), [Muse Code changelog](https://dev.meta.ai/docs/muse-code/changelog), [Meta Model API pricing](https://dev.meta.ai/docs/pricing-rate-limits), [Muse Help Center](https://meta.com/help/artificial-intelligence/1303670544995562), [Meta AI blog](https://ai.meta.com/blog/) (no posts since 2026-07) | tools, agents, models |
 | GitHub Copilot | [GitHub changelog, Copilot label](https://blog.github.com/changelog/label/copilot/) (the unfiltered page can be served days old), [Copilot docs](https://docs.github.com/en/copilot) ([source files](https://github.com/github/docs/tree/main/content/copilot), newer than fetched copies) | tools, agents |
@@ -32,7 +32,7 @@ Cited for what the pros say, with the date.
 
 | Who | Where |
 | --- | --- |
-| Andrej Karpathy | [GitHub](https://github.com/karpathy), his blog and YouTube channel |
+| Andrej Karpathy | [GitHub](https://github.com/karpathy), [his blog](https://karpathy.bearblog.dev/blog/) and YouTube channel |
 | Garry Tan | [gstack](https://github.com/garrytan/gstack), YC and personal YouTube |
 | Matt Pocock | [AI Hero posts](https://www.aihero.dev/posts) (dated; the home page is not), [skills](https://github.com/mattpocock/skills), YouTube |
 | Lauren Tan | [GitHub (poteto)](https://github.com/poteto), talks |

@@ -1,5 +1,5 @@
 # Matt Pocock
-Last checked: 2026-12-29
+Last checked: 2026-12-30
 
 ## Who
 Former voice coach turned developer educator: built Total TypeScript and now runs AI Hero, teaching engineers to code with AI. ([AI Hero](https://www.aihero.dev/), [Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock))
@@ -17,6 +17,7 @@ Former voice coach turned developer educator: built Total TypeScript and now run
 - 2026-09-17: Pragmatic Engineer podcast on AI skills. ([Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock))
 
 ## Changelog
+- 2026-12-30: Checked; no notable new items.
 - 2026-12-29: Checked; no notable new items.
 - 2026-12-28: Checked; no notable new items.
 - 2026-12-27: Checked; no notable new items.

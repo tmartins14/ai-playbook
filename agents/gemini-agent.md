@@ -25,6 +25,7 @@ Gemini agent is the part of Google's Gemini app that does things for you instead
 
 ## Going deeper
 - **Names to keep straight.** The first Gemini Agent was an experimental tool for US Ultra subscribers that reached the web on 2025-11-18. Gemini Spark was a separate beta, since renamed Tasks: one-off or scheduled jobs that each get their own thread. The new agent, launched 2026-12-14, is a single lasting conversation that uses the same task system. ([Gemini release notes](https://gemini.google/release-notes/), [Gemini Help: tasks](https://support.google.com/gemini/answer/17094507?hl=en))
+- **There is a separate one for businesses.** On 2026-12-09 Google said it was expanding a Gemini agent for businesses worldwide, on web and mobile, starting with enterprise customers. The announcement gives no price. ([Google](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/))
 - **Tasks reach more countries than the agent.** They need a personal account, age 18 or over and History turned on, and aren't offered in the EEA, UK, Switzerland or Nigeria. ([Gemini Help: tasks](https://support.google.com/gemini/answer/16596215))
 - **Which model runs it.** You can't pick one. Google's 2026-12-18 announcement says Gemini Helium is the agent's default, while the help page (a copy dated 2026-12-21) still names Gemini 4 Hydrogen. ([Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/), [Gemini Help: agent](https://support.google.com/gemini/answer/19051148))
 - **Where the work happens.** Background web work runs in virtual machines on Google Cloud that are isolated from each other in hardware. The agent can also use Chrome on your own computer, where it can reach sites you're signed in to. ([Google](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/), [Gemini Help: tasks](https://support.google.com/gemini/answer/17094507?hl=en))
@@ -46,4 +47,5 @@ As of 2026-12-29 we found nothing about the new agent itself from the practition
 - [Agent design](../engineering/agent-design.md), how agents like this are built (advanced)
 
 ## Changelog
+- 2026-12-30: Added the separate agent for businesses; other facts not re-checked.
 - 2026-12-29: Page created.

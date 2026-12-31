@@ -1,5 +1,5 @@
 # Models and use cases
-Last checked: 2026-12-23
+Last checked: 2026-12-30
 
 A model is the AI "brain" behind an app. Apps often let you choose one: bigger models are smarter and slower; smaller ones are fast and cheap. Most people can leave the app's default alone.
 
@@ -18,12 +18,12 @@ A model is the AI "brain" behind an app. Apps often let you choose one: bigger m
 | Gemini Helium | Google | High-volume work, sub-agents, everyday tasks at low latency | $1.50 / $7.50 | 2026-12-18 | [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) |
 | Gemini 4 Argon | Google | Complex coding, agents, math and science | $4 / $20 | 2026-10-13 | [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/) |
 | Gemini 3.8 Flash | Google | Fast software and agent workflows | $0.75 / $3.75 until 2026-12-31, then $1.50 / $7.50 | 2026-09-02 | [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/) |
-| Grok 4.7 | xAI | Long coding tasks, documents and other office work | from $2 / $6 | 2026-09-21 | [xAI](https://spacexsi.com/news/grok-4-7) |
+| Grok 4.7 | xAI | Long coding tasks, documents and other office work | $2 / $6 | 2026-09-21 | [xAI](https://spacexsi.com/news/grok-4-7) |
 | Muse Wonder 1.0 | Meta | Meta's most capable: complex software work, long-running agents (preview) | $4 / $20 | 2026-10-12 | [Meta](https://about.fb.com/news/2026/10/introducing-muse-wonder-models/) |
 | Muse Spark 1.3 | Meta | Agent and coding work at scale; the Spark family also runs Meta AI | $1.25 / $4.25 | 2026-09-02 | [Meta](https://research.meta.ai/blog/introducing-muse-spark-1-3) |
 | Muse Ember 1.1 | Meta | Cheap, high-volume work and sub-agents | $0.07 / $0.35 | 2026-12-08 | [Meta](https://research.meta.ai/blog/muse-ember-1-1) |
 
-Prices are standard API rates; Meta's are from its [pricing page](https://dev.meta.ai/docs/pricing-rate-limits) (as of 2026-12-23).
+Prices are standard API rates, as of 2026-12-30. Meta's come from its [pricing page](https://dev.meta.ai/docs/pricing-rate-limits), last seen in a current copy on 2026-12-23.
 
 ## Which model for which job
 
@@ -36,6 +36,7 @@ Prices are standard API rates; Meta's are from its [pricing page](https://dev.me
 - [Artificial Analysis](https://artificialanalysis.ai/): quality, speed and price side by side.
 
 ## Changelog
+- 2026-12-30: Rechecked the Claude, OpenAI, Google and xAI prices against each maker's page; no price changes. The Meta pricing page came back as an October copy, so Meta's prices were not re-confirmed.
 - 2026-12-23: Meta rows brought up to date: Muse Wonder, Muse Spark 1.3 and Muse Ember 1.1 replace the April Muse Spark entry. Filled the Gemini 3.8 Flash price. Rechecked the Claude, OpenAI, Google and xAI prices against each maker's page.
 - 2026-12-21: Claude Opus 5.6 and Sonnet 5.6 replace the 5.5 models; added Gemini 4 Carbon; filled the Gemini 4 Argon price (introductory pricing for both ended 2026-11-30); Grok 4.7 replaces Grok 4.6.
 - 2026-12-21: Added Gemini Helium, Gemini 4 Hydrogen and Gemini 4 Neon from Google's announcements (prices as of 2026-12-21). Gemini 4 Carbon still to add: no date or price found yet.

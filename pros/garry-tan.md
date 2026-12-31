@@ -1,5 +1,5 @@
 # Garry Tan
-Last checked: 2026-12-29
+Last checked: 2026-12-30
 
 ## Who
 President and CEO of Y Combinator, and a hands-on builder who shares his own AI coding setup. ([gstack](https://github.com/garrytan/gstack))
@@ -9,6 +9,7 @@ President and CEO of Y Combinator, and a hands-on builder who shares his own AI 
 - Sharing exact setups so others can copy a working process, not just tips. ([gstack](https://github.com/garrytan/gstack))
 
 ## Latest
+- 2026-12-30: gstack's README now reports that a test of its `/plan-ceo-review` skill showed no benefit. On 24 changes that were later undone, the skill was right on 5 and plain Claude Opus on 3, which the notes call too close to tell apart. ([gstack](https://github.com/garrytan/gstack))
 - 2026-12-29: gstack 1.116.2.0 stops asking before an agent deletes project files, resets or force-pushes. By default it now refuses only commands that would wipe a disk, your home folder, or a system or personal folder. To get the checks back, type `/careful` in a session or turn on the `destructive_guard` setting for all of them. The release also has a security fix and asks everyone to update. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-12-29: The same release gives every install `/captain`, where one session leads several workers, each in its own copy of the project, under a daily spending limit you set. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-12-28: gstack 1.116.1.0 includes security fixes and asks everyone to update. If you use its side panel in your own Chrome, you now have to connect it once with a key. In Codex, its review skill now repairs the serious bugs it finds instead of only listing them. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
@@ -25,6 +26,7 @@ President and CEO of Y Combinator, and a hands-on builder who shares his own AI 
 - Ongoing: gstack keeps shipping releases. ([gstack](https://github.com/garrytan/gstack))
 
 ## Changelog
+- 2026-12-30: Added the `/plan-ceo-review` test result.
 - 2026-12-29: Added gstack 1.116.2.0.
 - 2026-12-28: Added gstack 1.116.1.0.
 - 2026-12-27: Added gstack 1.116.0.0.

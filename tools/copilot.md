@@ -1,5 +1,5 @@
 # GitHub Copilot
-Last checked: 2026-12-24 · Level: everyone → builders
+Last checked: 2026-12-31 · Level: everyone → builders
 
 ## In plain English
 GitHub Copilot is an AI helper for people who write software. It suggests the next lines as you type, answers questions about your code, and can take on a whole task and hand back the finished change for you to check. It works inside popular code editors, in its own desktop app, in the terminal and on GitHub, the website where many teams keep their code. There is a free version, and paid plans buy more AI use and stronger models. If you don't write code, you probably want a different app: Microsoft's other Copilot products, for email, documents and general questions, are separate things with a similar name.
@@ -10,14 +10,14 @@ GitHub Copilot is an AI helper for people who write software. It suggests the ne
 - Your team already keeps its code on GitHub and wants a first review of each change before a person looks.
 
 ## What it's good and bad at
-- **It's where the code is.** Copilot runs in editors such as VS Code, JetBrains and Xcode, on GitHub's website and mobile app, in the terminal, and in a desktop app for Mac, Windows and Linux. ([GitHub docs](https://docs.github.com/en/copilot/get-started/features), [desktop app, 2026-07-07](https://blog.github.com/changelog/2026-07-07-github-copilot-app-available-to-all/))
+- **It's where the code is.** Copilot runs in editors such as VS Code, JetBrains and Xcode, on GitHub's website and mobile app, in the terminal, and in a desktop app for Mac, Windows and Linux. ([GitHub docs](https://docs.github.com/en/copilot/get-started/where-to-use-github-copilot), [desktop app, 2026-07-07](https://blog.github.com/changelog/2026-07-07-github-copilot-app-available-to-all/))
 - **You can hand off a task.** Assign Copilot an issue and it researches the code, makes the change on its own branch and can open a pull request for you to review. ([GitHub docs](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github))
 - **Many makers' models in one place.** Paid plans offer models from OpenAI, Anthropic, Google, xAI and others. Claude Opus 5.6 needs Pro+ or higher; Sonnet 5.6 is on Pro too. ([GitHub docs](https://docs.github.com/en/copilot/get-started/plans))
 - **Best on small, clear jobs.** GitHub suggests keeping broad refactors, vague requests and anything touching security, logins or personal data for yourself. ([GitHub docs](https://docs.github.com/copilot/how-tos/agents/copilot-coding-agent/best-practices-for-using-copilot-to-work-on-tasks))
 - **It makes mistakes in both directions.** GitHub warns that its code review can miss real problems and flag ones that don't exist, so it adds to a human review and doesn't replace one. ([GitHub docs](https://docs.github.com/en/copilot/responsible-use/agents))
 - **Your code may train AI unless you say no.** Since 2026-04-24 GitHub may use what you type and get back on the Free, Pro, Pro+ and Max plans. To stop it, set "Allow GitHub to use my data for AI model training" to Disabled in Copilot settings. Business and Enterprise accounts, and students and teachers who get Copilot through GitHub Education, aren't included. ([GitHub docs](https://docs.github.com/copilot/how-tos/manage-your-account/managing-copilot-policies-as-an-individual-subscriber))
 
-**Price tier** (US dollars, as of 2026-12-24; one AI credit is worth $0.01):
+**Price tier** (US dollars, as of 2026-12-31; one AI credit is worth $0.01):
 
 | Plan | Price per month | AI credits per month | What you get |
 | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Verified students get a free plan, and some teachers and open source maintainers
 - **Two places to run in the cloud.** Sessions on GitHub Actions stop at 59 minutes and change one repository. Newer cloud sandboxes can span repositories in one organization and carry on across the website, app, editor and terminal. Both work on one branch and open one pull request per task. ([GitHub docs](https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github))
 - **Teach it your project.** Put build steps, tests and standards in `.github/copilot-instructions.md`. Copilot also reads `AGENTS.md`, `CLAUDE.md` and `GEMINI.md`. Write each issue like a prompt, with acceptance criteria and the files to change. ([GitHub docs](https://docs.github.com/copilot/how-tos/agents/copilot-coding-agent/best-practices-for-using-copilot-to-work-on-tasks))
 - **Batch your feedback.** On a pull request, mention `@copilot` to ask for changes, and group comments with "Start a review" so it handles them together. ([GitHub docs](https://docs.github.com/copilot/how-tos/agents/copilot-coding-agent/best-practices-for-using-copilot-to-work-on-tasks))
-- **Other agents inside it.** Claude Code and Codex can run through paid individual Copilot plans. ([GitHub plans](https://github.com/features/copilot/plans))
+- **Other agents inside it.** Anthropic's Claude agent and OpenAI's Codex can take on tasks through a paid Copilot plan, in public preview as of 2026-12-31. You turn them on in your settings first. ([GitHub docs](https://docs.github.com/en/copilot/concepts/agent-capabilities/about-agents/about-third-party-coding-agents))
 - **Using your computer and browser.** Copilot can operate apps in cloud sessions to test its work, and since 2026-11-17 it can act in your signed-in Chrome or Edge browser. The browser feature launched as a public preview and is off by default. ([Computer use](https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/), [browser use](https://blog.github.com/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases/))
 - **In JetBrains.** Since 2026-12-24 the JetBrains plugin can run tasks on a schedule (preview) and start sessions on a connected remote machine. ([GitHub changelog](https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/))
 
@@ -53,4 +53,5 @@ Verified students get a free plan, and some teachers and open source maintainers
 - [GitHub changelog, Copilot label](https://blog.github.com/changelog/label/copilot/), every update (advanced)
 
 ## Changelog
+- 2026-12-31: Re-checked against GitHub's docs; prices and credits unchanged. Noted that third-party agents are in preview and need turning on, and replaced a docs link that had moved.
 - 2026-12-24: Page created.

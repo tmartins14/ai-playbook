@@ -48,7 +48,9 @@ A chatbot answers. An agent acts: it is an AI model given tools (search, files, 
 - 2026-12-25: Lauren Tan argues that the programming language you pick acts as a harness for agents: rules built into types, linters and compilers are enforced on every build, while written instructions fade as the context fills up. ([Turing Post](https://www.turingpost.com/podcast/s/turing_post/lauren_tan_poteto_your_programming_language_is_an_agent_harness))
 - 2026-12-23: Vaibhav Srivastav of OpenAI says to settle what a good result is, and how it's measured, before starting an agent on an hours-long run, and to keep its guardrails in the project's `AGENTS.md`. ([Latent Space](https://latent.space/p/openai-agentic-modes/))
 - 2026-12-18: Garry Tan's gstack adds a principle that a failed evaluation is an engineering lead to diagnose, not a reason to weaken the check, rerun until it passes or ship unverified. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
+- 2026-10-03: Simon Willison wants paid services to stop at a spending limit by default, since an agent can easily start one and a warning email won't stop the bill. ([Simon Willison](https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/))
 - 2026-09-17: Matt Pocock compares coding agents to the amnesiac lead in *Memento*: each session starts fresh, so the codebase and its docs have to carry what the agent needs to know. ([Pragmatic Engineer](https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock))
+- 2025-06-16: Simon Willison's "lethal trifecta": never give one agent private data, content a stranger could have written, and a way to send information out. Hidden instructions in that content can then leak your data, and filters can't be relied on to stop it. ([Simon Willison](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/))
 
 ## Further reading
 - [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents), Anthropic Engineering: workflows vs agents and the five patterns (beginner)
@@ -60,6 +62,7 @@ A chatbot answers. An agent acts: it is an AI model given tools (search, files, 
 - [Claude Code](../agents/claude-code.md), a working coding agent to learn from (beginner)
 
 ## Changelog
+- 2026-12-31: Added Simon Willison on the lethal trifecta and on spending limits.
 - 2026-12-30: Refreshed against sources; corrected how xAI's coordinator agents worked, added a caution about using a model as judge, and added Lauren Tan's point on languages.
 - 2026-12-24: Refreshed against sources; corrected the tool-naming advice and the refund example; added xAI's Android example and advice on long runs.
 - 2026-12-21: Page created.

@@ -1,5 +1,5 @@
 # Garry Tan
-Last checked: 2026-12-31
+Last checked: 2027-01-01
 
 ## Who
 President and CEO of Y Combinator, and a hands-on builder who shares his own AI coding setup. ([gstack](https://github.com/garrytan/gstack))
@@ -9,6 +9,8 @@ President and CEO of Y Combinator, and a hands-on builder who shares his own AI 
 - Sharing exact setups so others can copy a working process, not just tips. ([gstack](https://github.com/garrytan/gstack))
 
 ## Latest
+- 2027-01-01: gstack 1.117.0.0 adds `/benchmark --hunt`, which looks for slow code, times each fix against the original and checks that both give the same result. Ideas that fail a check or can't be told from noise are listed separately, not as wins. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
+- 2027-01-01: The same release cuts several planning skills to about a page each. `/office-hours` now looks for the one thing an idea depends on and says go, not like this, or find out first. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-12-30: gstack's README now reports that a test of its `/plan-ceo-review` skill showed no benefit. On 24 changes that were later undone, the skill was right on 5 and plain Claude Opus on 3, which the notes call too close to tell apart. ([gstack](https://github.com/garrytan/gstack))
 - 2026-12-29: gstack 1.116.2.0 stops asking before an agent deletes project files, resets or force-pushes. By default it now refuses only commands that would wipe a disk, your home folder, or a system or personal folder. To get the checks back, type `/careful` in a session or turn on the `destructive_guard` setting for all of them. The release also has a security fix and asks everyone to update. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-12-29: The same release gives every install `/captain`, where one session leads several workers, each in its own copy of the project, under a daily spending limit you set. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
@@ -26,6 +28,7 @@ President and CEO of Y Combinator, and a hands-on builder who shares his own AI 
 - Ongoing: gstack keeps shipping releases. ([gstack](https://github.com/garrytan/gstack))
 
 ## Changelog
+- 2027-01-01: Added gstack 1.117.0.0.
 - 2026-12-31: Checked; no new release and no notable new items.
 - 2026-12-30: Added the `/plan-ceo-review` test result.
 - 2026-12-29: Added gstack 1.116.2.0.

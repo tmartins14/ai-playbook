@@ -1,5 +1,5 @@
 # Models and effort
-Last checked: 2026-12-25 · Level: everyone → builders
+Last checked: 2027-01-01 · Level: everyone → builders
 
 ## In plain English
 Most AI apps give you two dials. The first is which model answers: bigger models handle harder problems but are slower and cost more, smaller ones are quick and cheap. The second is effort, sometimes called thinking or reasoning: how long the model works on a problem before it replies. More effort helps on hard problems and just wastes time on easy ones. For everyday use, the app's defaults are usually right, and a clearer request beats turning either dial.
@@ -17,7 +17,7 @@ Most AI apps give you two dials. The first is which model answers: bigger models
 5. **Don't max everything.** The highest setting can make a model slow and overthink ordinary requests. ([Simon Willison, 2026-06-02](https://simonwillison.net/2026/Jun/2/opus-4-8-on-max/))
 
 ## Going deeper
-**Effort is a dial on the API, not just in apps** (as of 2026-12-25):
+**Effort is a dial on the API, not just in apps** (as of 2027-01-01):
 - **Claude.** The `effort` setting (`output_config.effort`) takes `low`, `medium`, `high`, `xhigh` or `max`. The default is `high` on most models and `medium` on Opus 5.6, Sonnet 5.6, Opus 5.5 and Haiku 5.5. It covers all output: text, tool calls and thinking. It shapes how many tokens Claude spends but is not a hard budget; `max_tokens` is the hard cap. ([Claude docs: Effort](https://platform.claude.com/docs/en/build-with-claude/effort))
 - **Effort changes tool use too.** Lower effort means fewer, combined tool calls and terser updates; higher effort means more calls and more explanation. ([Claude docs: Effort](https://platform.claude.com/docs/en/build-with-claude/effort))
 - **Retest when you change models.** The same level doesn't mean the same amount of thinking from one model to the next; Anthropic says to test levels again when moving to Opus 5.6 or Sonnet 5.6. Both always think, so effort is the main control. ([Claude docs: Effort](https://platform.claude.com/docs/en/build-with-claude/effort))
@@ -26,7 +26,7 @@ Most AI apps give you two dials. The first is which model answers: bigger models
 - **Prompt caching.** Changing Claude's top-level effort between requests in one conversation can invalidate the cache, so hold it steady per workload; where supported, per-message effort lets you vary it without losing the cache. ([Claude docs: Effort](https://platform.claude.com/docs/en/build-with-claude/effort))
 
 **Picking a model for an app you build:**
-- **Two starting points.** Start small (Haiku) and upgrade only where tests show gaps, or start big (Opus) and step down model or effort once it works. ([Claude docs: Choosing a model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model))
+- **Two starting points.** Start small (Haiku) and upgrade only where tests show gaps, or start big (Opus) and step down model or effort once it works. If Opus still falls short at `xhigh` or `max`, Anthropic suggests moving up to Fable. ([Claude docs: Choosing a model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model))
 - **Effort before model.** Anthropic notes that tuning effort is often a better lever than switching models. ([Claude docs: Choosing a model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model))
 - **Cost per task, not per token.** Larger models cost more per token but can finish hard jobs in fewer steps, so the total can come out lower. ([Claude](https://www.claude.com/blog/claude-model-and-effort-level-in-claude-code))
 - **Mix models.** Pair a cheaper model doing most of the work with a frontier model it escalates to, so most tokens bill at the lower rate. ([Claude docs: Choosing a model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model))
@@ -43,6 +43,7 @@ Most AI apps give you two dials. The first is which model answers: bigger models
 - [Reasoning models](https://developers.openai.com/api/docs/guides/reasoning), OpenAI docs (advanced)
 
 ## Changelog
+- 2027-01-01: Re-checked against sources; added when Anthropic suggests moving from Opus to Fable.
 - 2026-12-25: Refreshed against sources; added GPT-6.3 Astra's effort levels and default.
 - 2026-12-21: Updated default effort levels for Opus 5.6 and Sonnet 5.6; added retesting advice.
 - 2026-12-20: Refreshed against Claude and OpenAI docs: added per-message effort for caching and the full list of OpenAI effort values. Other facts unchanged.

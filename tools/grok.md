@@ -34,13 +34,15 @@ People on an older SuperGrok or X Premium plan keep it, at the same price, unles
 - **Names to keep straight.** Grok is the chat app. Grok Build is the coding product; Cursor was renamed Grok Build on 2026-11-30. Grok Bot is a separate agent with its own cloud computer that keeps working in the background. See [Grok Bot](../agents/grok-bot.md). ([Cursor is now Grok Build](https://grok.com/news/cursor-is-now-grok-build), [Grok Bot FAQ](https://docs.grok.com/grok-bot/faq))
 - **One shared allowance.** Paid plans draw on a single weekly pool across Grok products. Video and long coding runs use it faster, and so does voice, which counts idle time too. When it runs out, paid features pause until it resets or you buy credits, but free-level chat and voice still work. ([Grok FAQ](https://docs.grok.com/grok/faq))
 - **Which model you get.** Since 2026-10-03, Grok 4.7 powers Expert mode on grok.com, and Fast mode for paying users. ([Grok changelog](https://grok.com/release-notes))
-- **For developers.** Grok 4.7 has a 500,000-token context window, costs $2 / $6 per million input / output tokens, and has four reasoning effort levels, with high as the default. Web search and X search are available as tools. See [Models](../models/README.md). ([Grok models](https://docs.grok.com/developers/models), [Grok 4.7 guide](https://docs.grok.com/developers/grok-4-7))
+- **Grok 5 is in a limited beta.** Announced 2026-12-31, and you have to apply. In the API it is open only to selected enterprise teams, with a 576,000-token context window. List price is $2 / $6 per million input / output tokens, half that during the beta, and double for prompts of 256,000 tokens or more. No date is given for a wider release. ([SpaceXSI](https://spacexsi.com/news/grok-5), [Grok models](https://docs.grok.com/developers/models), [Grok 5 guide](https://docs.grok.com/developers/grok-4-7))
+- **For developers.** Grok 4.7, the current model outside the beta, costs $2 / $6 per million input / output tokens. Web search and X search are available as tools. See [Models](../models/README.md). ([Introducing Grok 4.7](https://spacexsi.com/news/grok-4-7), [Grok docs](https://docs.grok.com/developers/models))
 - **Sudden traffic spikes are throttled.** Since 2026-12-14 a sharp jump in API use can return a 429 error with the code `slow_down`, so ramp up gradually. ([Grok API release notes](https://docs.grok.com/developers/release-notes))
 - **Encrypted chats stop being private from Grok.** Adding @Grok to an encrypted X group chat lets X and the company read messages from then until Grok is removed. ([X Help](https://help.x.com/en/using-x/about-grok))
 - **Connected Google data.** Content from Google apps you connect isn't used for AI training. ([Privacy policy](https://spacexsi.com/legal/privacy-policy))
 
 ## What the pros say
-Both are from 2025 and concern older Grok models.
+The two from 2025 concern older Grok models.
+- 2026-12-31: Simon Willison, who had early access to Grok 5, points to Artificial Analysis ranking it level with Gemini 4 Neon and just behind the best OpenAI and Anthropic models, and credits the company for publishing how much computing power training took. ([Simon Willison](https://simonwillison.net/2026/Dec/31/grok-5-river-1/))
 - 2025-07-11: Simon Willison reproduced Grok 4 searching X for Elon Musk's posts before answering a question on a contested topic. He thought it was probably unintended, and xAI later said it had changed Grok's instructions. ([Simon Willison](https://simonwillison.net/2025/Jul/11/grok-musk/))
 - 2025-02-23: He warned that because Grok reads posts from X, strangers can plant instructions in posts for it to follow, a risk known as prompt injection. ([Simon Willison](https://simonwillison.net/2025/Feb/23/grok-3-indirect-prompt-injection/))
 
@@ -49,10 +51,12 @@ Both are from 2025 and concern older Grok models.
 - [Grok website and app FAQ](https://docs.grok.com/grok/faq), limits, billing and files (beginner)
 - [Is Grok safe?](https://grok.com/safety), the company's own account of its safeguards (beginner)
 - [Grok news](https://grok.com/news), product announcements (beginner)
+- [Introducing Grok 5](https://spacexsi.com/news/grok-5), the beta announcement, with benchmarks from the maker (advanced)
 - [Introducing Grok 4.7](https://spacexsi.com/news/grok-4-7), with benchmarks from the maker (advanced)
 - [Grok models and pricing](https://docs.grok.com/developers/models), for the API (advanced)
 
 ## Changelog
+- 2027-01-01: Added the Grok 5 beta. Dropped Grok 4.7's context window and effort levels, because the docs pages that stated them now describe Grok 5. Other facts not re-checked.
 - 2026-12-30: Linked the new Grok Bot page; other facts not re-checked.
 - 2026-12-27: Re-checked against sources; added what still works after the weekly allowance runs out and updated the pricing link, which had moved.
 - 2026-12-22: Page created.

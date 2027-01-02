@@ -41,16 +41,20 @@ An eval is a test for AI output. You collect real examples of what you want the 
 - 2026-12-17: Hamel Husain and Antaripa Saha warn against choosing a model on a public benchmark score, because tasks and answer keys are often faulty. Use benchmarks to make a shortlist, read some of the transcripts, then test on your own work. ([Hamel Husain](https://hamel.dev/blog/posts/benchmarks/index.html))
 - 2026-12-18: Garry Tan's gstack now tells its agents to treat a failed evaluation as a lead: keep the original failure record, find the root cause, and never weaken the check to get a pass. ([gstack CHANGELOG](https://github.com/garrytan/gstack/blob/main/CHANGELOG.md))
 - 2026-11-28 (updated): Hamel Husain and Shreya Shankar's evals FAQ says that in their projects, 60 to 80% of development time goes to error analysis and evaluation, and that one domain expert should own the judgment of what's good. ([Hamel Husain](https://hamel.dev/blog/posts/evals-faq/))
+- 2026-10-20: Hamel Husain and Antaripa Saha tested decision models, which return a probability instead of text, as judges. They advise tuning the pass mark on your own labelled examples instead of using the default of 0.50. Husain works at OpenAI, whose model scored highest in this one small test. ([Husain and Saha](https://hamel.dev/blog/posts/decision-model-evals/index.html), [hamel.dev](https://hamel.dev/))
+- 2026-06-29: Husain argues that a product that is hard to test is hard for users to check as well, so design answers people can verify, with sources and assumptions shown. ([Hamel Husain](https://hamel.dev/blog/posts/eval-smell/index.html))
 - 2026-01-09: Anthropic's engineers say eval scores can't be trusted until someone reads the transcripts behind them. ([Anthropic Engineering](https://anthropic.com/engineering/demystifying-evals-for-ai-agents))
 
 ## Further reading
 - [Define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests), Claude docs (beginner)
 - [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices), OpenAI docs (beginner)
 - [AI Evals: Everything You Need to Know](https://hamel.dev/blog/posts/evals-faq/), Hamel Husain and Shreya Shankar (advanced)
+- [Hamel Husain](../pros/hamel-husain.md), dated highlights in this playbook (beginner)
 - [Demystifying evals for AI agents](https://anthropic.com/engineering/demystifying-evals-for-ai-agents), Anthropic Engineering (advanced)
 - [Models and effort](models-and-effort.md), test settings on your own data (beginner)
 
 ## Changelog
+- 2027-01-01: Added two of Hamel Husain's posts and linked the new page. Other facts not re-checked.
 - 2026-12-27: Re-checked against sources; no changes needed.
 - 2026-12-22: Re-checked against sources. Added the benchmarks post and OpenAI's Evals shutdown; dropped an OpenAI citation that didn't support the text-similarity point.
 - 2026-12-19: Added Garry Tan's gstack principle on failed evals.

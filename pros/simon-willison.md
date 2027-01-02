@@ -1,5 +1,5 @@
 # Simon Willison
-Last checked: 2026-12-31
+Last checked: 2027-01-01
 
 ## Who
 Independent open source developer who has blogged since 2002 and now writes mostly about language models, coding agents and AI security. Co-created the Django web framework; builds Datasette, for exploring and publishing data, and LLM, a command-line tool for working with AI models. Named two risks that come up across this playbook: "prompt injection" and the "lethal trifecta". ([About page](https://simonwillison.net/about/))
@@ -14,6 +14,7 @@ Worth knowing when you read the blog: it carries a weekly sponsor. Willison says
 - **Keep a collection of things that work.** Save small working examples, then ask an agent to combine them into something new. ([Agentic Engineering Patterns](https://simonwillison.net/guides/agentic-engineering-patterns/hoard-things-you-know-how-to-do/))
 
 ## Latest
+- 2026-12-31: Tried Grok 5 before release and noted that Artificial Analysis puts it level with Gemini 4 Neon, just behind the best from OpenAI and Anthropic. Also covered River-1-Base, a very large open model from a new company, and praised both makers for sharing their training compute figures. ([Simon Willison](https://simonwillison.net/2026/Dec/31/grok-5-river-1/))
 - 2026-12-30: Used Skydive, OpenAI's tool for controlling a Mac, to describe a simple 3D object out loud, have it modelled in Bambu Studio and send it to a 3D printer. ([Simon Willison](https://simonwillison.net/2026/Dec/30/jarvis/))
 - 2026-12-30: Called Google's notice about a break-in at a Gemini testing environment "frustratingly vague", and quoted Helen Toner asking Google to say plainly whether model weights were stolen. ([Simon Willison](https://simonwillison.net/2026/Dec/30/helen-toner/))
 - 2026-12-29: Had GPT-6.3 Astra and Claude Opus 5.6 edit some of the videos in a 25-day series, working from the footage and its subtitles, and judged the result about as good as editing by hand, or slightly better. Agents also made web pages from the transcripts, which keeps the words the speaker's own. ([Simon Willison](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/))
@@ -32,4 +33,5 @@ Worth knowing when you read the blog: it carries a weekly sponsor. Willison says
 - [The weblog](https://simonwillison.net/), updated most days
 
 ## Changelog
+- 2027-01-01: Added the Grok 5 and River-1-Base post.
 - 2026-12-31: Page created.

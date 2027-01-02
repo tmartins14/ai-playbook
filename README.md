@@ -30,8 +30,8 @@ flowchart LR
 | [Agent tools](agents/) | AI that does multi-step work for you: coding agents, desktop agents, personal agents | [Claude Code](agents/claude-code.md), [Claude Cowork](agents/claude-cowork.md), [Claude Duet](agents/claude-duet.md), [Codex](agents/codex.md), [Muse](agents/muse.md), [Gemini agent](agents/gemini-agent.md), [Grok Bot](agents/grok-bot.md) |
 | [AI engineering](engineering/) | How to get good results: prompting, context, evals, RAG, fine-tuning | [Prompting](engineering/prompting.md), [Context](engineering/context.md), [Models and effort](engineering/models-and-effort.md), [Evals](engineering/evals.md), [RAG](engineering/rag.md), [Fine-tuning](engineering/fine-tuning.md), [Agent design](engineering/agent-design.md) |
 | [Models and use cases](models/) | Which model for which job, from which company, at what price | [The models table](models/README.md) |
-| [From the pros](pros/) | What leading practitioners are saying and building, latest first | [Karpathy](pros/andrej-karpathy.md), [Garry Tan](pros/garry-tan.md), [Matt Pocock](pros/matt-pocock.md), [Lauren Tan](pros/lauren-tan.md), [Simon Willison](pros/simon-willison.md) |
-| [Release notes](releases/) | What shipped on each platform, week by week | [December 2026](releases/2026-12.md) |
+| [From the pros](pros/) | What leading practitioners are saying and building, latest first | [Karpathy](pros/andrej-karpathy.md), [Garry Tan](pros/garry-tan.md), [Matt Pocock](pros/matt-pocock.md), [Lauren Tan](pros/lauren-tan.md), [Simon Willison](pros/simon-willison.md), [Hamel Husain](pros/hamel-husain.md) |
+| [Release notes](releases/) | What shipped on each platform, week by week | [January 2027](releases/2027-01.md), [December 2026](releases/2026-12.md) |
 | [What I found interesting](interesting/) | My own picks and takes. The only opinion section | [Latest](interesting/README.md) |
 
 ## I want to...
@@ -53,7 +53,7 @@ flowchart LR
 
 ## This month
 
-See [December 2026 release notes](releases/2026-12.md). Highlights: Anthropic released Claude Opus 5.6 and Sonnet 5.6, OpenAI shipped GPT-6.3 Astra and GPT-Live-1.2 voice with live video, and Google released Gemini Helium for fast, high-volume work.
+See [January 2027 release notes](releases/2027-01.md). The month has just started, so these highlights are from [December](releases/2026-12.md): xAI opened a limited beta of Grok 5, Anthropic released Claude Opus 5.6 and Sonnet 5.6, and OpenAI shipped GPT-6.3 Astra.
 
 ## Stale pages
 

@@ -61,6 +61,6 @@ GitHub `.atom` feeds are blocked for this agent. For a GitHub repo's recent acti
 - [x] agents/gemini-agent.md
 - [x] agents/grok-bot.md
 - [x] pros/simon-willison.md
-- [ ] pros/hamel-husain.md
+- [x] pros/hamel-husain.md
 - [ ] engineering/mcp-and-tools.md
 - [ ] engineering/safety-and-privacy.md (plain-English: what to never paste into an AI, how to check answers)
